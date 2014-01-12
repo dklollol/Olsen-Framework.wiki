@@ -1,1 +1,6 @@
-Welcome to the Olsen-Framework wiki!
+### File structure
+* /core/
+* /customization/
+* /utility/
+* init.sqf
+* description.ext
