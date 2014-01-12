@@ -1,1 +1,1 @@
-wip
+The only thing to edit in description.ext is the **maxPlayers** it has to match the amount of playable units in the mission.
