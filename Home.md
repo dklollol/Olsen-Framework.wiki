@@ -1,4 +1,5 @@
-### File structure
+File structure
+=============
 * core
 * customization
 * utility
