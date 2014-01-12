@@ -1,4 +1,4 @@
-File structure
+Framework structure
 =============
 * core
 * customization
