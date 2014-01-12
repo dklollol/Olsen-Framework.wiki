@@ -4,4 +4,4 @@ File structure
 * customization
 * utility
 * init.sqf
-* description.ext
+* [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
