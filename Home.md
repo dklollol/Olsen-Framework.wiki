@@ -1,6 +1,6 @@
 ### File structure
-* /core/
-* /customization/
-* /utility/
+* core
+* customization
+* utility
 * init.sqf
 * description.ext
