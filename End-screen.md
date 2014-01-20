@@ -1,0 +1,1 @@
+![End screen example](http://oi39.tinypic.com/2njhhev.jpg)
