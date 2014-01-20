@@ -28,4 +28,4 @@ https://github.com/dklollol/Olsen-Framework/issues
 * [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Vehicle custom gear)
 
 # Making your first mission
-Comming soon!
+[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
