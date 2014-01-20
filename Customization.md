@@ -1,7 +1,7 @@
 # Customization Structure
 * core (Nothing to do here)
-* settings.sqf
-* endConditions.sqf
-* vehGear.sqf
-* briefing.sqf
-* gear.sqf
+* [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf)
+* [endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
+* [vehGear.sqf](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
+* [briefing.sqf](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf)
+* [gear.sqf](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
