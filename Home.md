@@ -1,5 +1,4 @@
-Introduction
-=============
+# Introduction
 This framework is made as a tool for **United Operations** with the intent of making anyone capable of making missions and to make mission making as easy as possible. I using this framework as a project to supplement my ongoing candidate in computer science at the university of Copenhagen.
 
 # Code Editor
@@ -7,8 +6,7 @@ I highly recommend using a code editor like **Notepad++**. It will help you spot
 
 http://notepad-plus-plus.org/download/
 
-Framework structure
-=============
+# Framework structure
 * [core](https://github.com/dklollol/Olsen-Framework/wiki/core)
 * [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
 * [customization](https://github.com/dklollol/Olsen-Framework/wiki/customization)
@@ -16,8 +14,7 @@ Framework structure
 * [init.sqf](https://github.com/dklollol/Olsen-Framework/wiki/init.sqf)
 * [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
 
-Built in features
-=============
+# Built in features
 * [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen) (Mission statistics)
 * [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/End conditions)
 * [Spectator](https://github.com/dklollol/Olsen-Framework/wiki/Spectator)
@@ -25,6 +22,5 @@ Built in features
 * [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Infantry custom gear)
 * [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Vehicle custom gear)
 
-Making your first mission
-=============
+# Making your first mission
 Comming soon!
