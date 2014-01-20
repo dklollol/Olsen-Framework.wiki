@@ -1,6 +1,6 @@
 Introduction
 =============
-This framework is made as a tool for United Operations with the intent of making anyone capable of making missions and to make mission making as easy as possible.
+This framework is made as a tool for **United Operations** with the intent of making anyone capable of making missions and to make mission making as easy as possible.
 
 # Code Editor
 I highly recommend using a code editor like **Notepad++**. It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for Arma 2 code but, setting Notepad++ to C++ should be sufficient.
