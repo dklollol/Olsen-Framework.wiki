@@ -13,11 +13,11 @@ https://github.com/dklollol/Olsen-Framework/issues
 
 # Framework structure
 Overview of the file structure in the framework, also being an index into the framework.
-* [core](https://github.com/dklollol/Olsen-Framework/wiki/core)
+* core (Nothing to do here)
 * [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
 * [customization](https://github.com/dklollol/Olsen-Framework/wiki/customization)
 * [utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
-* [init.sqf](https://github.com/dklollol/Olsen-Framework/wiki/init.sqf)
+* init.sqf (Nothing to do here)
 * [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
 
 # Built in features
