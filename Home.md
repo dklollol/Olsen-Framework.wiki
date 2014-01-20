@@ -12,6 +12,7 @@ The Arma 2 coding community is riddled with **bad code** based on **guess work**
 https://github.com/dklollol/Olsen-Framework/issues
 
 # Framework structure
+Overview of the file structure in the framework, also being an index into the framework.
 * [core](https://github.com/dklollol/Olsen-Framework/wiki/core)
 * [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
 * [customization](https://github.com/dklollol/Olsen-Framework/wiki/customization)
