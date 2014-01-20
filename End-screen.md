@@ -4,6 +4,6 @@ The end screen is showed when the mission has been completed based on the [custo
 
 * The text input in **ENDMISSION** is whats displayed at the top of the end screen.
 
-* The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM** and ADDAITEAM.
+* The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM** and **ADDAITEAM**.
 
 ![End screen example](http://oi39.tinypic.com/2njhhev.jpg)
