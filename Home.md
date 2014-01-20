@@ -18,12 +18,12 @@ Framework structure
 
 Built in features
 =============
-* End screen (Mission statistics)
-* End conditions
-* Spectator
-* Briefing
-* Infantry custom gear
-* Vehicle custom gear
+* [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen) (Mission statistics)
+* [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/End conditions)
+* [Spectator](https://github.com/dklollol/Olsen-Framework/wiki/Spectator)
+* [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/Briefing)
+* [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Infantry custom gear)
+* [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Vehicle custom gear)
 
 Making your first mission
 =============
