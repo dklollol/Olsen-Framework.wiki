@@ -9,6 +9,8 @@ http://notepad-plus-plus.org/download/
 # Important Note
 The Arma 2 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the issue tracker and let me make a framework compatible module, so that others can benefit from the feature.
 
+https://github.com/dklollol/Olsen-Framework/issues
+
 # Framework structure
 * [core](https://github.com/dklollol/Olsen-Framework/wiki/core)
 * [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
