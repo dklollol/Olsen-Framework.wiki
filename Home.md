@@ -20,6 +20,7 @@ https://github.com/dklollol/Olsen-Framework/issues
 * [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
 
 # Built in features
+The following features are currently hard coded into the framework so you will have to work with the framework implementation.
 * [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen) (Mission statistics)
 * [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/End conditions)
 * [Spectator](https://github.com/dklollol/Olsen-Framework/wiki/Spectator)
