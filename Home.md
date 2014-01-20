@@ -15,3 +15,15 @@ Framework structure
 * [utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
 * [init.sqf](https://github.com/dklollol/Olsen-Framework/wiki/init.sqf)
 * [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
+
+Built in features
+=============
+* End screen (Mission statistics)
+* End conditions
+* Spectator
+* Briefing
+* Infantry custom gear
+* Vehicle custom gear
+
+Making your first mission
+=============
