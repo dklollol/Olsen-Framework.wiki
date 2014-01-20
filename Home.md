@@ -1,12 +1,12 @@
 # Introduction
 This framework is made as a tool for **United Operations** with the intent of making anyone capable of making missions and to make mission making as easy as possible. I using this framework as a project to supplement my ongoing candidate in computer science at the university of Copenhagen.
 
-# Code Editor
+## Code Editor
 I highly recommend using a code editor like **Notepad++**. It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for Arma 2 code but, setting Notepad++ language to **C++** should be sufficient.
 
 http://notepad-plus-plus.org/download/
 
-# Important Note
+## Important Note
 The Arma 2 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the issue tracker and let me make a framework compatible module, so that others can benefit from the feature.
 
 https://github.com/dklollol/Olsen-Framework/issues
