@@ -19,7 +19,7 @@ ADDAITEAM(resistance, "RESISTANCE");
 ADDAITEAM(civilian, "CIVILIAN");
 
 # Tracking vehicles
-To add vehicles to be tracked by the end screen you put the following into the init of the unit on the editor. The **"vehTeam"** has to corresponding with framework name of the team. 
+To add vehicles to be tracked by the end screen you put the following into the init of the unit on the editor. The **"vehTeam"** has to corresponding with the **framework name** of the team. 
 
 Example:
 
