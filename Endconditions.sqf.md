@@ -1,4 +1,4 @@
-The end conditions are checks to see if the mission has been completed. Stock these checks only run every **60 seconds**, to reduce server stress and to make sure the mission does not end immediately. But the **checking rate** can be changed in the sleep at the end of the file.
+The **end conditions** are checks to see if the mission has been completed. Stock these checks only run every **60 seconds**, to reduce server stress and to make sure the mission does not end immediately. But the **checking rate** can be changed in the sleep at the end of the file.
 
 Example:
 
@@ -17,6 +17,22 @@ Destruction example:
 _If the UAZ is dead, then the mission ends with "BLUFOR has destroyed the UAZ"._
 
 # Linking conditions
+The **end conditions** can have unlimited complexity, they can be linked **inline** with **||** or **&&**. In other words with **OR** or **AND**.
+
+The **end conditions** can also be linked through a method called **nesting if statements**.
+
+Inline example: _EVAC A and EVAC B is not valid code._
+
+    if (!(alive HVT) && (EVAC A || EVAC B)) exitWith {
+
+        ENDMISSION("BLUFOR has executed the HVT and successfully evacuated");
+
+    };
+_If the HVT is dead and BLUFOR has evacuated from point A or point B, then the mission ends with "BLUFOR has executed the HVT and successfully evacuated"._
+
+Nesting example:
+
+    test
 
 # Destruction condition
 
