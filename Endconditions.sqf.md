@@ -5,7 +5,7 @@ Example:
     sleep (60);
 
 # Ending the mission
-To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen).
+To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen). When calling ENDMISSION it must be called from the inside of an "exitWith" not a "then".
 
 Destruction example:
 
@@ -32,7 +32,11 @@ _If the HVT is dead and BLUFOR has evacuated from point A or point B, then the m
 
 Nesting example:
 
-    test
+    if (!(alive HVT) && (EVAC A || EVAC B)) exitWith {
+
+        ENDMISSION("BLUFOR has executed the HVT and successfully evacuated");
+
+    };
 
 # Destruction condition
 
