@@ -1,0 +1,20 @@
+The end conditions are checks to see if the mission has been completed. Stock these checks only run every **60 seconds**, to reduce server stress and to make sure the mission does not end immediately. But the **checking rate** can be changed in the sleep at the end of the file.
+
+example:
+
+    sleep (60);
+
+# Ending the mission
+To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text displayed displayed on the top of the end screen. See [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen)
+
+# Linking conditions
+
+# Destruction condition
+
+# Causality condition
+
+# Area condition
+
+# Waypoint condition
+
+# Item condition
