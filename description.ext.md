@@ -4,4 +4,4 @@ Example:
 
     maxPlayers = 9;
 
-This file also compiles the gear script and the vehicle gear script, before the map is shown when loading in, so that all gear is given correctly, in the right order without any inconsistencies.
+This file also compiles the **gear script** and the **vehicle gear script**, before the map is shown when loading in, so that all gear is given correctly, in the right order without any inconsistencies.
