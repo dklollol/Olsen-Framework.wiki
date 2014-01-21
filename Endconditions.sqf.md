@@ -11,7 +11,7 @@ Destruction example:
 
     if (!(alive UAZ)) exitWith {
 
-        ENDMISSION("BLUFOR WIN!");
+        ENDMISSION("BLUFOR has destroyed the UAZ");
 
     };
 _If the UAZ is dead, then the mission ends with "BLUFOR has destroyed the UAZ"._
