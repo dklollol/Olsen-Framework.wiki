@@ -7,7 +7,14 @@ Example:
 # Ending the mission
 To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen).
 
-Example:
+Destruction example:
+
+    if (!(alive UAZ)) exitWith {
+
+        ENDMISSION("BLUFOR WIN!");
+
+    };
+_If the UAZ is dead, then the mission ends with "BLUFOR has destroyed the UAZ"._
 
 # Linking conditions
 
