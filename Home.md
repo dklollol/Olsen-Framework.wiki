@@ -23,7 +23,7 @@ Overview of the file structure in the framework, also being an index into the fr
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
 * [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen)
-* [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/End conditions)
+* [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
 * Spectating (Nothing to do here)
 * [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/Briefing)
 * [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Infantry custom gear)
