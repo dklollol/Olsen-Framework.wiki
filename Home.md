@@ -25,9 +25,9 @@ The following features are currently hard coded into the framework so you will h
 * [End screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen)
 * [End conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
 * Spectating (Nothing to do here)
-* [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/Briefing)
-* [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Infantry custom gear)
-* [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/Vehicle custom gear)
+* [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf)
+* [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
+* [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
 
 # Making your first mission
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
