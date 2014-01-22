@@ -23,6 +23,7 @@ The **end conditions** can have unlimited complexity, they can be linked **inlin
 
 The **end conditions** can also be linked through a method called **nesting if statements**.
 
+## Inline
 Inline example: _EVAC A and EVAC B is not valid code._
 
     if (!(alive HVT) && (EVAC A || EVAC B)) exitWith {
@@ -32,13 +33,25 @@ Inline example: _EVAC A and EVAC B is not valid code._
     };
 _If the HVT is dead and BLUFOR has evacuated from point A or point B, then the mission ends with "BLUFOR has executed the HVT and successfully evacuated"._
 
-Nesting example:
+## Nesting
+Nesting example: _BLUFORCASUALTY is not valid code._
 
-    if (!(alive HVT) && (EVAC A || EVAC B)) exitWith {
+    if (!(alive HVT)) then {
 
-        ENDMISSION("BLUFOR has executed the HVT and successfully evacuated");
+        if (BLUFORCASUALTY < 35) exitWith {
+
+            ENDMISSION("BLUFOR has executed the HVT without too many casualties");
+
+        } else {
+
+            ENDMISSION("BLUFOR has executed the HVT and fucked up");
+
+        };
 
     };
+_If the HVT is dead and BLUFOR has taken **less** then 35% casualties then it ends with "BLUFOR has executed the HVT without too many casualties"._
+
+_If the HVT is dead and BLUFOR has taken **more** then 35% casualties then it ends with "BLUFOR has executed the HVT and fucked up"._
 
 # Destruction condition
 
