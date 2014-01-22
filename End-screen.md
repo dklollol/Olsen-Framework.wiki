@@ -1,7 +1,7 @@
 The end screen is showed when the mission has been completed based on the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
 
 # End scenario
-The end screen comes up when ENDMISSION(TEXT) is called from the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
+The end screen comes up when **ENDMISSION(TEXT)** is called from the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
 
 Example: 
 
