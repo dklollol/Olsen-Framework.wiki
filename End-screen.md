@@ -3,6 +3,8 @@ The end screen is showed when the mission has been completed based on the [custo
 # End scenario
 The end screen comes up when **ENDMISSION(TEXT)** is called from the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
 
+You can use **`<br/>`** to make line breaks, like pressing enter, in the end screen text.
+
 Example: 
 
     ENDMISSION("BLUFOR WIN!");
