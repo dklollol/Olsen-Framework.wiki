@@ -12,7 +12,7 @@ The teams displayed on the end screen are configured in [customization\settings.
 
 **TEAM** is the actual Arma 2 team (west, east, resistance, civilian). 
 
-**NAME** is the **framework name** for the team in the framework, that is displayed on the end screen.
+**NAME** is the **framework name** for the team, that is displayed on the end screen.
 
 Example:
 
