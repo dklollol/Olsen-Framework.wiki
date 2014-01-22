@@ -54,6 +54,15 @@ _If the HVT is dead and BLUFOR has taken **less** then 35% casualties then it en
 _If the HVT is dead and BLUFOR has taken **more** then 35% casualties then it ends with "BLUFOR has executed the HVT and fucked up"._
 
 # Destruction condition
+Destroying **static objects** or **vehicles** or killing **high value targets**, this is all coded in the same fashion. Using the function [**alive**](http://community.bistudio.com/wiki/alive) it returns true if the unit is alive. But we want it to return true, if the unit is dead, for our **end condition** so we use **!** which inverts the result.
+
+Example:
+
+    if (!(alive UAZ)) exitWith {
+
+        ENDMISSION("BLUFOR has destroyed the UAZ");
+
+    };
 
 # Causality condition
 
