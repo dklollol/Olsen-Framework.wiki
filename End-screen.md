@@ -8,7 +8,7 @@ Example:
     ENDMISSION("BLUFOR WIN!");
 
 # Setting up teams
-The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM(TEAM, NAME)** for **players** and **ADDAITEAM(TEAM, NAME)** for **ai's**. TEAM is the actual Arma 2 team (west, east, resistance, civilian). NAME is the custom name for the team in the framework, that is displayed on the end screen.
+The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM(TEAM, NAME)** for **players** and **ADDAITEAM(TEAM, NAME)** for **ai's**. TEAM is the actual Arma 2 team (west, east, resistance, civilian). NAME is the custom **framework name** for the team in the framework, that is displayed on the end screen.
 
 Example:
 
