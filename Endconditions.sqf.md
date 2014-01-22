@@ -64,7 +64,22 @@ Example:
 
     };
 
-# Causality condition
+# Casualty condition
+The casualty percentage of a team can be retrieved with **CASUALITYCHECK(TEAM, VARIABLE)**. The casualty percentage can be used to end the mission or to determine how well the mission was completed.
+
+**TEAM** is the framework name for the team.
+
+**VARIABLE** is the variable name where the casualty percentage will be stored.
+
+Example:
+
+    CASUALITYCHECK("WEST", _westCasualty);
+
+    if (_westCasualty >= 50) exitWith {
+
+        ENDMISSION("OPFOR DECISIVE VICTORY<br />BLUFOR has retreated due to casualties."); 
+
+    };
 
 # Area condition
 
