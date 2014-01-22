@@ -84,7 +84,10 @@ Example:
     };
 
 # Area condition
+Comming soon!
 
 # Waypoint condition
+Comming soon!
 
 # Item condition
+Comming soon!
