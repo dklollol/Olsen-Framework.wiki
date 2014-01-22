@@ -77,7 +77,7 @@ Example:
 
     if (_westCasualty >= 50) exitWith {
 
-        ENDMISSION("OPFOR DECISIVE VICTORY<br />BLUFOR has retreated due to casualties."); 
+        ENDMISSION("OPFOR DECISIVE VICTORY<br/>BLUFOR has retreated due to casualties."); 
 
     };
 
