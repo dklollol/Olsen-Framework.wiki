@@ -9,7 +9,7 @@ To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text disp
 
 You can use **`<br/>`** to make line breaks, like pressing enter, in the end screen text.
 
-When calling **ENDMISSION** it must be called from the inside of an **exitWith** not a **then**.
+When calling **ENDMISSION** it must be called from the inside of an [**exitWith**](http://community.bistudio.com/wiki/exitWith) not a [**then**](http://community.bistudio.com/wiki/then).
 
 Destruction example:
 
