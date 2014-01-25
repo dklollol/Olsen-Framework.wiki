@@ -29,6 +29,7 @@ The following features are currently hard coded into the framework so you will h
 * [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf)
 * [Infantry custom gear](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
 * [Vehicle custom gear](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
+* [Group names](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf) (Shown on the map)
 
 # Making your first mission
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
