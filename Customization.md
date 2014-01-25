@@ -1,4 +1,5 @@
-# Customization Structure
+The customization folder contains all the files necessary to customization the frameworks inbuilt features. 
+
 * core (Nothing to do here)
 * [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf)
 * [endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
