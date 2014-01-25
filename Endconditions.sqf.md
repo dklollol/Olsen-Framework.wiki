@@ -21,7 +21,7 @@ Destruction example:
 _If the UAZ is dead, then the mission ends with "BLUFOR has destroyed the UAZ"._
 
 # Linking conditions
-The **end conditions** can have unlimited complexity, they can be linked **inline** with **||** or **&&**. In other words with **OR** or **AND**.
+The **end conditions** can have unlimited complexity, they can be linked **inline** with [**||** or **&&**](http://community.bistudio.com/wiki/Operators#Logical_Operators). In other words with [**OR** or **AND**](http://community.bistudio.com/wiki/Operators#Logical_Operators).
 
 The **end conditions** can also be linked through a method called **nesting if statements**.
 
