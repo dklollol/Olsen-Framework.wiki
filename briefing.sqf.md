@@ -26,7 +26,7 @@ Structure example: _BRIEFING is not valid code._
     };
 
 # A team briefing
-Here is an example of a briefing following a pretty standard format.
+Here is an example of a briefing following a pretty standard format. All the lines in the briefing have to start without indentation, otherwise you will get a excess of spaces in your briefing in game. 
 
 You can use **`<br/>`** to make line breaks, just like pressing enter.
 
