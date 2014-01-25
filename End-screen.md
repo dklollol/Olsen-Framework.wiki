@@ -12,7 +12,7 @@ Example:
 # Setting up teams
 The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM(TEAM, NAME)** for **players** and **ADDAITEAM(TEAM, NAME)** for **ai's**. 
 
-**TEAM** is the actual Arma 2 team (west, east, resistance, civilian). 
+**TEAM** is the actual Arma 2 team ([west](http://community.bistudio.com/wiki/west), [east](http://community.bistudio.com/wiki/east), [resistance](http://community.bistudio.com/wiki/resistance), [civilian](http://community.bistudio.com/wiki/civilian)). 
 
 **NAME** is the **framework name** for the team, that is displayed on the end screen.
 
