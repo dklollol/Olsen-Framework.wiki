@@ -26,3 +26,46 @@ Structure example: _BRIEFING is not valid code._
     };
 
 # A team briefing
+Here is an example of a briefing following a pretty standard format.
+
+    case west: {
+
+    NEWTAB("V. Command & Signal:")
+    Platoon net channel 1<br/>
+    Command 1'6 Short Range 4<br/>
+    RTO 1'6R<br/>
+    2IC 1'7<br/>
+    1st Squad 1'1 Short Range 1<br/>
+    2nd Squad 1'2 Short Range 2<br/>
+    3rd Squad 1'3 Short Range 3<br/>
+    M113 1 Metal 1<br/>
+    M113 2 Metal 2<br/>
+    M113 3 Metal 3
+    ENDTAB;
+
+    NEWTAB("IV. Service Support:")
+    All M113s have spare ammo for each sections weapons.<br />
+    Riflemen have 2 satchels.
+    ENDTAB;
+
+    NEWTAB("III. Execution:")
+    As per CO's intent.
+    ENDTAB;
+
+    NEWTAB("II. Mission:")
+    1st Platoon is tasked with seizing the town of Wolak from the PKK and destroying the weapon shipments at the Coltan mine.
+    ENDTAB;
+
+    NEWTAB("B. Friendly Forces:")
+    1 Platoon from 70th Mechanized Infantry Brigade.
+    ENDTAB;
+
+    NEWTAB("A. Enemy Forces:")
+    At least two platoons of PKK insurgents are reported in the area, likely mostly positioned around the town and the mine. HUMNIT has reported that the PKK are storing several trucks full of weapons at the mine. In addition the PKK have likely set ambushes and sentries on the access roads into Wolak.
+    ENDTAB;
+
+    NEWTAB("I. Situation:")
+    PKK forces (Parti Karkerani Kurdistan or the Kurdistan Workers' Party) have seized control of the town of Wolak, expelling many of the civilians. Our Platoon from the 70th Mechanized Infantry Brigade has been dispatched to secure the area.
+    ENDTAB;
+
+    };
