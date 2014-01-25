@@ -33,6 +33,6 @@ Example:
 
     (vehicle this) setVariable ["vehName", "Humvee M2"];
 
-    (vehicle this) setVariable ["vehTeam", "WEST"];
+    (vehicle this) setVariable ["vehTeam", "USMC"];
 
-![End screen example](http://oi39.tinypic.com/2njhhev.jpg)
+![End screen example](http://i40.tinypic.com/1rw2ft.png)
