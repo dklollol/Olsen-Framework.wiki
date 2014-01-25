@@ -18,13 +18,13 @@ The teams displayed on the end screen are configured in [customization\settings.
 
 Example:
 
-    ADDPLAYABLETEAM(west, "WEST");
-
-    ADDAITEAM(east, "EAST");
-
-    ADDAITEAM(resistance, "RESISTANCE");
-
-    ADDAITEAM(civilian, "CIVILIAN");
+    ADDPLAYABLETEAM(west, "USMC");
+    
+    ADDAITEAM(east, "VDV");
+    
+    ADDAITEAM(resistance, "PMC");
+    
+    ADDAITEAM(civilian, "Utes civilians");
 
 # Tracking vehicles
 To add vehicles to be tracked by the end screen you put the following into the init of the unit on the editor. The **"vehTeam"** has to corresponding with the **framework name** of the team. 
