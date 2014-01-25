@@ -24,3 +24,5 @@ Structure example: _BRIEFING is not valid code._
         };
     
     };
+
+# A team briefing
