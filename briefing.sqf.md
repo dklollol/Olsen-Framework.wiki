@@ -8,19 +8,19 @@ Structure example: _BRIEFING is not valid code._
     switch (side player) do {
     
         case west: {
-            
+            BRIEFING
         };
     
         case east: {
-            
+            BRIEFING
         };
     
         case resistance: {
-            
+            BRIEFING
         };
     
         case civilian: {
-            
+            BRIEFING
         };
     
     };
