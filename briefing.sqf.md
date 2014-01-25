@@ -28,6 +28,8 @@ Structure example: _BRIEFING is not valid code._
 # A team briefing
 Here is an example of a briefing following a pretty standard format.
 
+You can use **`<br/>`** to make line breaks, like pressing enter.
+
     case west: {
 
     NEWTAB("V. Command & Signal:")
