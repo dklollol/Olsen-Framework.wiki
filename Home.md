@@ -33,4 +33,3 @@ The following features are currently hard coded into the framework so you will h
 
 # Making your first mission
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
-<iframe width="560" height="315" src="//www.youtube.com/embed/TdBzKnhGqpY" frameborder="0" allowfullscreen></iframe>
