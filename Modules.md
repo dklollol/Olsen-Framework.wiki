@@ -10,9 +10,12 @@ Example:
     ADDMODULE("safe spawn");
 
 # Module structure
-The modules are **compiled** and **called** in their own environments so there is no **danger** of addressing other **local variables**. The **name** of the module is dictated by the **folder name**.
+The module is **compiled** and **called** in their own environments so there is no **danger** of addressing other **local variables**. The **name** of the module is dictated by the **folder name**.
+
+## Design convention
 
 ### init.sqf
+The init.sqf is the start of the 
 
 ### settings.sqf
 
