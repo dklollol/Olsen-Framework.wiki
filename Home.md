@@ -35,7 +35,7 @@ The following features are currently hard coded into the framework so you will h
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
 
 # ORBATs made by the community
-[British ORBATs](https://github.com/dklollol/Olsen-Framework/wiki#ORBATs)
+[British ORBATs](https://github.com/dklollol/Olsen-Framework/wiki/ORBATS)
 
 # TODO:
 [https://github.com/dklollol/Olsen-Framework/wiki#wiki-making-your-first-mission](https://github.com/dklollol/Olsen-Framework/wiki#wiki-making-your-first-mission)
