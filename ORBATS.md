@@ -7,6 +7,8 @@ This is all community made orbats.
 
 ### German ORBATs
 
+#Need insperation?
+[Take a look at United operations themeplate post. ](http://forums.unitedoperations.net/index.php/topic/19971-template-platoons/)
 
 #Upload your own ORBAT
 Everyone can upload their own ORBAT. Just look at how others have formated their page, and make something that makes sense.
