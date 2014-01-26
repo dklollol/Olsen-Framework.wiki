@@ -6,3 +6,8 @@ This is all community made orbats.
 ### USMC ORBATs
 
 ### German ORBATs
+
+
+#Upload your own ORBAT
+Everyone can upload their own ORBAT. Just look at how others have formated their page, and make something that makes sense.
+I suggest uploading images to imgur.com and files to jumpshare.com
