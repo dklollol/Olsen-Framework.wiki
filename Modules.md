@@ -32,3 +32,13 @@ Example:
 
 ### settings.sqf
 If the module has any **settings** then the settings.sqf file must be made. Inside the settings.sqf file all **settings** have to be declared using `#define` so that the module doesn't take up unnecessary variable space. It is **important** to properly comment the settings so that the mission maker can **tweak** the module to his needs.
+
+Example:
+
+    // LEADERDISTANCE
+    // On spawn, if your squad leader is further then LEADERDISTANCE away, you get the option to teleport to him.
+    #define LEADERDISTANCE 200
+    
+    // SPAWNDISTANCE
+    // If you move SPAWNDISTANCE away from your spawnpoint you loose the option to teleport.
+    #define SPAWNDISTANCE 200
