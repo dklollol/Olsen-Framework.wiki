@@ -10,3 +10,4 @@ Example: _25 min = 60 seconds * 25_
 # View distances
 
 # Setting up teams
+About setting up the teams please read about the [end screen.](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen)
