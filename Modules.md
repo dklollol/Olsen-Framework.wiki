@@ -10,7 +10,9 @@ Example:
     ADDMODULE("safe spawn");
 
 # Module structure
-The modules are **compiled** and **called** in their own environments so there is no **danger** of addressing other **local variables**. The **name** of the module is dictated by the **folder name**.
+The modules are **compiled** and **called** in their own environments so there is no **danger** of addressing other **local variables**. 
+
+The **name** of the module is dictated by the **folder name**.
 
 ## Design convention
 The module can contain **anything** but there are **2 files** in the module that have to follow the module design convention:
