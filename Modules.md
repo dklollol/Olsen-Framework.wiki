@@ -10,15 +10,25 @@ Example:
     ADDMODULE("safe spawn");
 
 # Module structure
-The modules are compiled and called in their own environments so there is no **danger** of addressing other **local variables**. 
+The modules are compiled and called in their own environments so there is no **danger** of addressing other **local variables**. The **name** of the module is dictated by the **folder name**. The module can contain **anything** but there are **2 files** in the module that have to follow the module **design convention**, the init.sqf and settings.sqf.
 
-The **name** of the module is dictated by the **folder name**.
+Module structure example:
 
-## Design convention
-The module can contain **anything** but there are **2 files** in the module that have to follow the module design convention:
+    jip teleport
+        - init.sqf
+        - settings.sqf
+        - teleportAction.sqf
 
 ### init.sqf
-The init.sqf is the **start** of the module, from here **anything** is possible, but it has to begin with `#include "settings.sqf"` **if** there is
+The init.sqf is the **start** of the module, from here **anything** is possible. But if the module has any **settings** then `#include "settings.sqf"` has to be put at the start of the file, so that the **settings** are included.
 
+Example:
+
+    #include "settings.sqf"
+    
+    if (!isDedicated) then {
+        if (((leader player) distance player) >  LEADERDISTANCE) then {
+    ...
 
 ### settings.sqf
+If the module has any **settings** then the settings.sqf file must be made. Inside the settings.sqf file all **settings** have to be declared using `#define` so that the module doesn't take up unnecessary variable space. 
