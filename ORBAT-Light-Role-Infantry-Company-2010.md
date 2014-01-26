@@ -1,7 +1,7 @@
 ### Download
 [Mission File](http://jmp.sh/v/a1g0i8dl4cuUluNa3ONQ) [backup version in text] (https://github.com/dklollol/Olsen-Framework/wiki/ORBAT-Light-Role-Infantry-Company-2010-mission.sqf)
 
-Gear.sqf file
+[Gear.sqf file] (http://jmp.sh/v/15avjGgSUdmMqvVeia0U) [Backup version in text] ()
 
 # Description
 ![](http://i.imgur.com/LLqPIpy.png)
