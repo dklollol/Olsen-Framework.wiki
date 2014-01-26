@@ -6,6 +6,7 @@
 # How to install
 1. Download the mission file, and extract the contents into your \missions\ folder.
 2. Open the mission called BritishOrbat on Utes
+
 * a: Select the units that you want in your mission and copy and paste them into your own mission.
 * b: merge BritishOrbat with your own mission, and then remove the units that you dont want.
 
