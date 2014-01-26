@@ -11,6 +11,9 @@ Example:
 
 # Module structure
 
+
 ## init.sqf
 
 ## settings.sqf
+
+# Making your first module
