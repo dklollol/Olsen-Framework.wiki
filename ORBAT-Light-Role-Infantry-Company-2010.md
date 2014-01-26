@@ -3,6 +3,14 @@
 
 [Gear.sqf file] (http://jmp.sh/v/15avjGgSUdmMqvVeia0U) - [Backup version in text] (https://github.com/dklollol/Olsen-Framework/wiki/ORBAT-Light-Role-Infantry-Company-2010-gear.sqf)
 
+# How to install
+1. Download the mission file, and extract the contents into your \missions\ folder.
+2. Open the mission called BritishOrbat on Utes
+3. a: Select the units that you want in your mission and copy and paste them into your own mission.
+3. b: merge BritishOrbat with your own mission, and then remove the units that you dont want.
+
+**I highly suggest that you use a fresh copied version of the framework, and not use the one that is used to show of this orbat.**
+
 # Description
 ![](http://i.imgur.com/LLqPIpy.png)
 ![](http://i.imgur.com/gK92UMj.png)
@@ -16,6 +24,3 @@ This organisation is generally applicable to all British Army and RAF Regiment c
 
 ## Source
 [A  Guide to British Orbats](https://docs.google.com/document/d/16w2nNxJA8rwZ7xLnXTbjPN_qg3dm3qsepZVAWpPYTqI/edit#bookmark=id.5eyeytc70p15)
-
-# How to install
-Just move the units over that you want to use, they should all be organised correctly on the slotting screen.
