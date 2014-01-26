@@ -31,4 +31,4 @@ Example:
     ...
 
 ### settings.sqf
-If the module has any **settings** then the settings.sqf file must be made. Inside the settings.sqf file all **settings** have to be declared using `#define` so that the module doesn't take up unnecessary variable space. 
+If the module has any **settings** then the settings.sqf file must be made. Inside the settings.sqf file all **settings** have to be declared using `#define` so that the module doesn't take up unnecessary variable space. It is **important** to properly comment the settings so that the mission maker can **tweak** the module to his needs.
