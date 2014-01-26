@@ -13,6 +13,16 @@
 **I highly suggest that you use a fresh copied version of the framework, and not use the one that is used to show of this orbat.**
 
 # Description
+
+    **Tactical HQ**
+        Company Commander (Major)
+        Company Sergeant Major
+        Signaller/s (Optional)
+    **Control HQ**
+        Company 2IC (Captain)
+        Company Aid Post/Team
+        Signaller/s (Optional)
+
 ![](http://i.imgur.com/LLqPIpy.png)
 ![](http://i.imgur.com/gK92UMj.png)
 ![](http://i.imgur.com/5xpifTe.jpg)
