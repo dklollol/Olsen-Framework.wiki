@@ -44,8 +44,6 @@ The following features are currently hard coded into the framework so you will h
 
 [https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
 
-[https://github.com/dklollol/Olsen-Framework/wiki/modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
-
 [https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
 
 [https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
