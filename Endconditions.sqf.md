@@ -85,14 +85,6 @@ Example:
 
 # Area condition
 
-If you want to set a extraction area or once someone leaves an area, you can place a trigger and name it something.
-
-    if(triggeractivated name) exitWith {
-
-    ENDMISSION("U.S. forces have successfully extracted<br/>good work");
-
-    };
-
 # Waypoint condition
 Comming soon!
 
