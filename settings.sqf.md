@@ -18,7 +18,7 @@ There are **lots of things to consider** when setting the view distances because
 * If the client can see **further** then the **server (ai)**, then the player can **spot** and **engage** the **ai** without them being able to fight back.
 * If the view distance is **too high**, for the players computer to handle, then the player will have to **lower the view distance** which allows the **ai** to **spot** and **engage** from further away then the player.
 
-### Important note
+## Important note
 If you set the view distance to **5 km** then it is technically possible that when your flying, in a helicopter or plane, that a you get **shot down** by ZSU-23-4 Shilka **from 5 km away**.
 
 Example:
