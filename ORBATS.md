@@ -5,6 +5,8 @@ This is all community made orbats.
 
 ### USMC ORBATs
 
+[U.S. Marine Corps (2010 - Present)](https://github.com/Nathan423/USMC_Rifle_Platoon/wiki/U.S.-Marine-Corps-Infantry-platoon)
+
 ### German ORBATs
 
 #Need insperation?
