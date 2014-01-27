@@ -25,7 +25,7 @@ Now that we have single commands and block commands, we need to make the opening
 
 This tells the game that the following cases are going to be the choices available to choose from. you then want to add 
 
-    case "_name_":
+    case "name":
     {
     
     };
@@ -35,7 +35,7 @@ the final product should be
 
     switch (_type) do {
 
-       case "_name_":
+       case "name":
        {
 
           gear stuff goes here.
