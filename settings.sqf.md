@@ -25,13 +25,13 @@ Example:
 
     if (isServer) then {
     
-        setViewDistance 2500;
+        setViewDistance 2500; //View distance for the server (the ai's)
     
     };
 
     if (!isDedicated) then {
     
-        setViewDistance 2500;
+        setViewDistance 2500; //View distance for the player
     	
     };
 
