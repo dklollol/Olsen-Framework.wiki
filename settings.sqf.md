@@ -16,7 +16,7 @@ There are **lots of things to consider** when setting the view distances because
 
 ### Client considerations
 * If the client can see **further** then the **server (ai)**, then the player can **spot** and **engage** the **ai** without them being able to fight back.
-* If the view distance is **so high** that the player **lags**, then the player will have to **lower** the view distance and then the **ai** can **spot** and **engage** further then the player.
+* If the view distance is too high for the players pc to handle then he will have to lower the view distance, but now the ai can out spot and engage him.
 
 # Setting up teams
 About setting up the teams please read about the [end screen.](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen)
