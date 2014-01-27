@@ -8,7 +8,7 @@ Example: _25 min = 60 seconds * 25_
     timeLimit = 60 * 25;
 
 # View distances
-There are *lots of things to consider** when setting the view distances because it is a **huge performance factor** for both the **client** and **server** and the view distance **has to be set for both of them separately**. The **server** and **client** should have **the same view distance** for the most balanced and realistic experience.
+There are **lots of things to consider** when setting the view distances because it is a **huge performance factor** for both the **client** and **server** and the view distance **has to be set for both of them separately**. The **server** and **client** should have **the same view distance** for the most balanced and realistic experience.
 
 ### Server considerations
 * The view distance dictates from how far away the **ai** can **spot** and **engage** you.
