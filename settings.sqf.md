@@ -12,7 +12,7 @@ There are **lots of things to consider** when setting the view distances because
 
 ### Server considerations
 * The view distance dictates from how far away the **ai** can **spot** and **engage** you.
-* The **higher** the view distance, the **less ai's** you can have in your mission without lag.
+* The **higher** the view distance, the **less ai's** you can have in your mission without **server lag**.
 
 ### Client considerations
 * If the client can see **further** then the **server (ai)**, then the player can **spot** and **engage** the **ai** without them being able to fight back.
