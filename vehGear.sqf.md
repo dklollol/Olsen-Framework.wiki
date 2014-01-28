@@ -36,8 +36,6 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 
     case "HUMMVEE": {
 
-        CLEARCARGO;
-
         ADDWEAPONCARGO("ACE_M16A4_EOT", 3);
 
         ADDMAGAZINECARGO("ACE_30Rnd_556x45_S_Stanag", 20);
@@ -47,6 +45,8 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 **Add additional** example:
 
     case "UAZ": {
+
+        CLEARCARGO;
 
         ADDWEAPONCARGO("ACE_AK74M_Kobra", 2);
 
