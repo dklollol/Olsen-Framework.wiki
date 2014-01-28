@@ -38,6 +38,8 @@ Example:
 
         PACKIFAK(1, 0, 1);
 
+        ADDMAGAZINES("ACE_Morphine", 1);
+
         ADDWEAPON("ACE_Map");
 
         ADDWEAPON("Binocular");
