@@ -1,4 +1,4 @@
-![cat](http://kuvaton.com/browse/28796/cat_and_gun.jpg)
+![cat](http://pics.kuvaton.com/kuvei/cat_and_gun.jpg)
 
 The gear.sqf file is used to set the **inventory** of **unit**.
 
