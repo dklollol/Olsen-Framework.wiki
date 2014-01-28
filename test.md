@@ -38,6 +38,7 @@ To **add magazines** to the **backpack** use **ADDRUCKMAGAZINES(MAGAZINE, AMOUNT
 
 To **add a weapon** on the **ACE back slot** use **ADDONBACKWEAPON(WEAPON)**.
 
+To **set the IFAK**, the **3 magical slots** above the binocular slot, use **PACKIFAK(SLOT1, SLOT2, SLOT3)**.
 
 Example:
 
