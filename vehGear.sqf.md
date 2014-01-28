@@ -1,6 +1,6 @@
 The vehGear.sqf file is used to set the **inventory** of **vehicles**.
 
-To **give** a vehicle a **custom loadout** you use **[this, NAME] call VEHGEARSCRIPT;**, in the **initialization field** of the vehicle, where **NAME** is the **custom text name** of the loadout.
+To **give** a vehicle a **custom loadout** you use **[this, NAME] call VEHGEARSCRIPT**, in the **initialization field** of the vehicle, where **NAME** is the **custom text name** of the loadout.
 
 Example:
 
