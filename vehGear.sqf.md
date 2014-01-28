@@ -32,18 +32,6 @@ To **add magazines** use **ADDMAGAZINECARGO(MAGAZINE, AMMOUNT)**.
 
 To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 
-**Add additional** example:
-
-    case "HUMMVEE": {
-
-        ADDWEAPONCARGO("ACE_M16A4_EOT", 3);
-
-        ADDMAGAZINECARGO("ACE_30Rnd_556x45_S_Stanag", 20);
-
-    };
-
-![example](http://s16.postimg.org/504l27dwl/humvee.png)
-
 **Clean out** example:
 
     case "UAZ": {
@@ -57,3 +45,15 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
     };
 
 ![example](http://s4.postimg.org/dwrsw0tkt/uaz.png)
+
+**Add additional** example:
+
+    case "HUMMVEE": {
+
+        ADDWEAPONCARGO("ACE_M16A4_EOT", 3);
+
+        ADDMAGAZINECARGO("ACE_30Rnd_556x45_S_Stanag", 20);
+
+    };
+
+![example](http://s16.postimg.org/504l27dwl/humvee.png)
