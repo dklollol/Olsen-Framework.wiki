@@ -1,5 +1,3 @@
-![cat](http://pics.kuvaton.com/kuvei/cat_and_gun.jpg)
-
 The gear.sqf file is used to set the **inventory** of **unit**.
 
 To **give** a unit a **custom loadout** you use **[this, LOADOUT, GROUPNAME] call GEARSCRIPT**, in the **initialization field** of the unit, where **NAME** is the **custom text name** of the loadout and **GROUPNAME** is the [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names).
@@ -75,4 +73,34 @@ Example:
 ![example](http://s30.postimg.org/t45hqogep/gear_inf.png)
 
 # Defines
-Using **defines** is a technique to reduce the size of your gear script and make it
+Using **defines** is a technique to **reduce the size** of your gear script and make it **smaller**. When ever **2 loadouts** have a minimum of **2 items in common** it is worth making a **define**.
+
+**Example**:
+
+    switch (_type) do {
+        case "SL": {
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+            ADDMAGAZINES("HandGrenade_West", 1);
+            ADDWEAPON("ACE_M16A4_EOT");
+        };
+
+        case "MEDIC": {
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+            ADDMAGAZINES("HandGrenade_West", 1);
+            ADDWEAPON("ACE_M4A1_C");
+        };
+    };
+
+**Becomes**:
+
+    switch (_type) do {
+        case "SL": {
+            STANAGFRAG;
+            ADDWEAPON("ACE_M4A1_C");
+        };
+
+        case "MEDIC": {
+            STANAGFRAG;
+            ADDWEAPON("ACE_M4A1_C");
+        };
+    };
