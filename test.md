@@ -52,7 +52,7 @@ Example:
         
         ADDWEAPON("ACE_CharliePack");
         
-        ADDRUCKMAGAZINES("SmokeShellGreen", 2);
+        ADDRUCKMAGAZINES("ACE_33Rnd_9x19_G18", 2);
 
         ADDRUCKWEAPONS("ACE_Glock18", 2);
         
