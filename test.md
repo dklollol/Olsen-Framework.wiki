@@ -30,7 +30,12 @@ When making a **loadout** if you give the unit the **magazines** for the weapon,
 
 To **add weapons** use **ADDWEAPON(WEAPON)**.
 
-To **add magazines** use **ADDMAGAZINES(MAGAZINE, AMMOUNT)**.
+To **add magazines** use **ADDMAGAZINES(MAGAZINE, AMOUNT)**.
+
+To **add weapons** to the **backpack** use **ADDONBACKWEAPON(WEAPON, AMOUNT)**.
+
+To **add magazines** to the **backpack** use **ADDRUCKMAGAZINES(MAGAZINE, AMOUNT)**.
+
 
 Example:
 
