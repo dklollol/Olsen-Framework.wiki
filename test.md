@@ -28,9 +28,9 @@ Example: _LOADOUT is not valid code._
 # Making a loadout
 When making a **loadout** if you give the unit the **magazines** for the weapon, **before** giving him the **weapon**, he will spawn with the weapon **loaded**. Before packing a **backpack** you need to add the **backpack** first.
 
-To **add weapons** use **ADDMAGAZINECARGO(MAGAZINE, AMMOUNT)**.
+To **add weapons** use **ADDWEAPON(WEAPON)**.
 
-To **add magazines** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
+To **add magazines** use **ADDMAGAZINES((MAGAZINE, AMMOUNT)**.
 
 Example:
 
@@ -55,3 +55,5 @@ Example:
     };
 
 ![example](http://i42.tinypic.com/j7g84l.png)
+
+# Defines
