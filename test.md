@@ -54,4 +54,4 @@ Example:
 
     };
 
-![example](http://i41.tinypic.com/2l8w3f4.png)
+![example](http://i42.tinypic.com/j7g84l.png)
