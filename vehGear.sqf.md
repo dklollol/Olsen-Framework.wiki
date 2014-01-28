@@ -26,4 +26,4 @@ Example: _LOADOUT is not valid code._
     };
 
 # Making a vehicle loadout
-When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. 
+When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To clear out the inventory [clearMagazineCargo](http://community.bistudio.com/wiki/clearMagazineCargo) and [clearWeaponCargo](http://community.bistudio.com/wiki/clearWeaponCargo) is used.
