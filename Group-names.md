@@ -2,7 +2,7 @@ Custom **group names** are really important since they clear up all **confusion*
 
 Custom **group names** are handled by the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf). It has to be set on every squad member, to make sure that even if only 1 guy slots into the squad, the custom **group name** will still be displayed. 
 
-The following line is put into the **initialization field** of the unit, please see [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf).
+The following line is put into the **initialization field** of the unit, **please see** [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf).
 
 Example:
 
