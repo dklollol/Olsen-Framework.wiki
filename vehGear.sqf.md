@@ -26,3 +26,4 @@ Example: _LOADOUT is not valid code._
     };
 
 # Making a vehicle loadout
+When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle **first**, or just to **add additional** equipment to whats already inside the vehicle. 
