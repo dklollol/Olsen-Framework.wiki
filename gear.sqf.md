@@ -1,5 +1,3 @@
-[All ACE classnames](http://browser.six-projects.net/cfg_weapons/classlist?utf8=%E2%9C%93&version=66&commit=Change&options%5Bgroup_by%5D=weap_type&options%5Bcustom_type%5D=&options%5Bfaction%5D=)
-
 The gear.sqf file is used to set the **inventory** of **unit**.
 
 To **give** a unit a **custom loadout** you use **[this, LOADOUT, GROUPNAME] call GEARSCRIPT**, in the **initialization field** of the unit, where **NAME** is the **custom text name** of the loadout and **GROUPNAME** is the [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names).
@@ -29,6 +27,10 @@ Example: _LOADOUT is not valid code._
 
 # Making a loadout
 When making a **loadout** if you give the unit the **magazines** for the weapon, **before** giving him the **weapon**, he will spawn with the weapon **loaded**. Before packing a **backpack** you need to add the **backpack** first.
+
+[All ACE classnames](http://browser.six-projects.net/cfg_weapons)
+
+[All UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
 
 To **add weapons** use **ADDWEAPON(WEAPON)**.
 
