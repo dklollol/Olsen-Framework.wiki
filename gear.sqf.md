@@ -1,3 +1,5 @@
+[All ACE classnames](http://browser.six-projects.net/cfg_weapons/classlist?utf8=%E2%9C%93&version=66&commit=Change&options%5Bgroup_by%5D=weap_type&options%5Bcustom_type%5D=&options%5Bfaction%5D=)
+
 The gear.sqf file is used to set the **inventory** of **unit**.
 
 To **give** a unit a **custom loadout** you use **[this, LOADOUT, GROUPNAME] call GEARSCRIPT**, in the **initialization field** of the unit, where **NAME** is the **custom text name** of the loadout and **GROUPNAME** is the [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names).
