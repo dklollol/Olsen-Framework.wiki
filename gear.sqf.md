@@ -117,3 +117,74 @@ The format for using defines is **#define NAME \** where **NAME** is what the co
 
 # Dynamic defines
 The more **powerful** thing about **defines** is that you can give them **parameters** like a normal function. It is **just like before** but the **parameters** are written like this: **#define NAME(PARAMETER1, PARAMETER2, PARAMETER3, ... )**.
+
+**Example**:
+
+    switch (_type) do {
+        case "SL": {
+            BASIC;
+            ADDWEAPON("ItemGPS");
+            ADDWEAPON("ACE_Map_Tools");
+            ADDWEAPON("Binocular");
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+            ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDWEAPON("ACE_M16A4_EOT");
+            ADDMAGAZINES("HandGrenade_West", 2);
+            ADDMAGAZINES("SmokeShellGreen", 1);
+            ADDMAGAZINES("SmokeShell", 1);
+            ADDWEAPON("ACRE_PRC117F");
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 5);
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDRUCKMAGAZINES("SmokeShell", 1);
+            ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+        };
+
+        case "LAT": {
+            BASIC;
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
+            ADDWEAPON("ACE_M16A4_EOT");
+            ADDMAGAZINES("HandGrenade_West", 2);
+            ADDMAGAZINES("SmokeShell", 2);
+            ADDWEAPON("ACE_CharliePack");
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6);
+            ADDONBACKWEAPON("ACE_M136_CSRS");
+        };
+    };
+
+**Becomes**:
+
+    #define USMCGEAR(STANAG, TRACER, FRAG, WHITE, GREEN) \
+    ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", STANAG); \
+    ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", TRACER); \
+    ADDMAGAZINES("HandGrenade_West", FRAG); \
+    ADDMAGAZINES("SmokeShell", WHITE); \
+    ADDMAGAZINES("SmokeShellGreen", GREEN);
+
+    #define USMCGEARBACK(STANAG, TRACER, WHITE, GREEN) \
+    ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", STANAG); \
+    ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", TRACER); \
+    ADDRUCKMAGAZINES("SmokeShell", WHITE); \
+    ADDRUCKMAGAZINES("SmokeShellGreen", GREEN);
+
+    switch (_type) do {
+        case "SL": {
+            BASIC;
+            USMCGEAR(7, 1, 2, 1, 1);
+            ADDWEAPON("ItemGPS");
+            ADDWEAPON("ACE_Map_Tools");
+            ADDWEAPON("Binocular");
+            ADDWEAPON("ACE_M16A4_EOT");
+            ADDWEAPON("ACRE_PRC117F");
+            USMCGEARBACK(5, 1, 1, 1);
+        };
+
+        case "LAT": {
+            BASIC;
+            USMCGEAR(8, 0, 2, 2, 0);
+            ADDWEAPON("ACE_M16A4_EOT");
+            ADDWEAPON("ACE_CharliePack");
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6);
+            ADDONBACKWEAPON("ACE_M136_CSRS");
+            USMCGEARBACK(6, 0, 0, 0);
+        };
+    };
