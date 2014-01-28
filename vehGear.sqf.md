@@ -11,4 +11,16 @@ Example:
 # Switch structure
 The vehicle gear script uses a **case switch** to separate the vehicle loadouts. A **switch** basically takes an **input** and compares it to all the **cases** until it spots a match and executes the matched loadout. The **case switch** uses **custom text names** to differentiate the loadouts.
 
+    switch (_type) do {
+        
+        case "HUMMVEE": {
+            LOADOUT
+        };
+        
+        case "UAZ": {
+            LOADOUT
+        };
+        
+    };
+
 # Making a vehicle loadout
