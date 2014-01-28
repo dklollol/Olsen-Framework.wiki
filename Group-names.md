@@ -4,6 +4,8 @@ Custom **group names** are handled by the [gear script](https://github.com/dklol
 
 The following line is put into the **initialization field** of the unit, **please see** [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf).
 
+![example](http://s29.postimg.org/nn240x4av/hitman.png)
+
 Example:
 
     [this, "SL", "1.1 HITMAN"] call GEARSCRIPT;
