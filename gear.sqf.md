@@ -93,6 +93,10 @@ Using **defines** is a technique to **reduce the size** of your gear script and 
 
 **Becomes**:
 
+    #define STANAGFRAG \
+    ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+    ADDMAGAZINES("HandGrenade_West", 1);
+
     switch (_type) do {
         case "SL": {
             STANAGFRAG;
