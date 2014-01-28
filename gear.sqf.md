@@ -1,59 +1,75 @@
-The **gear.sqf** is used to give individual units custom gear. It is preferred by both mission makers and players on a server. The basic commands used are:
+The gear.sqf file is used to set the **inventory** of **unit**.
 
-    ADDWEAPON("Weapon name");
+To **give** a unit a **custom loadout** you use **[this, LOADOUT, GROUPNAME] call GEARSCRIPT**, in the **initialization field** of the unit, where **NAME** is the **custom text name** of the loadout and **GROUPNAME** is the [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names).
 
-This command adds the specified weapon to the unit's gear
+Example:
 
-    ADDMAGAZINES("Magazine name", # of magazines);
+    [this, "SL", "1.1"] call GEARSCRIPT;
 
-This command adds the number of specified magazines to the unit's gear
+![example](http://i44.tinypic.com/2h7kygx.png)
 
-    ADDONBACKWEAPON("Weapon name");
+# Switch structure
+The gear script uses a **case switch** to separate the loadouts. A **switch** basically takes an **input** and compares it to all the **cases** until it spots a match and executes the matched loadout. The **case switch** uses **custom text names** to differentiate the loadouts.
 
-This command adds the weapon to the ACE back slot on a unit's gear
-
-    ADDRUCKMAGAZINES("Magazine name", 3 of magazines);
-
-This command adds the specified amount of magazines to the backpack. **MUST** have a backpack on to show up.
-
-If you want to start the mission with the weapon loaded, put the **ADDMAGAZINES** command before **ADDWEAPON**. to start unloaded, **ADDWEAPON** goes before **ADDMAGAZINES**. these can be considered **basic commands** and will be the basis of all gear additions. This will do fine as a starting point but if you have multiple **classes** or the special gear for the unit. you can group up the commands into a **#define _name_** function. the example below shows how to make said function. It is usually best to make the name in all caps.
-
-    #define name; \
-    ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6); \
-    ADDWEAPON("ACE_M4_C"); \
-    ADDWEAPON("Binocular");
-
-Notice how after each command there is a **\**. this indicates that the line will be included within the **#define** function. the last line indicates that is the end of the function and will not count any command after that within the function itself. make these before you add the **_type** code.
-
-Now that we have single commands and block commands, we need to make the opening of the **gear.sqf** we start by adding the following.
+Example: _LOADOUT is not valid code._
 
     switch (_type) do {
-    
+        
+        case "SL": {
+            LOADOUT
+        };
+        
+        case "SNIPER": {
+            LOADOUT
+        };
+        
     };
 
-This tells the game that the following cases are going to be the choices available to choose from. you then want to add 
+# Making a loadout
+When making a **loadout** if you give the unit the **magazines** for the weapon, **before** giving him the **weapon**, he will spawn with the weapon **loaded**. Before packing a **backpack** you need to add the **backpack** first.
 
-    case "name":
-    {
-    
+To **add weapons** use **ADDWEAPON(WEAPON)**.
+
+To **add magazines** use **ADDMAGAZINES(MAGAZINE, AMOUNT)**.
+
+To **add weapons** to the **backpack** use **ADDRUCKWEAPONS(WEAPON, AMOUNT)**.
+
+To **add magazines** to the **backpack** use **ADDRUCKMAGAZINES(MAGAZINE, AMOUNT)**.
+
+To **add a weapon** on the **ACE back slot** use **ADDONBACKWEAPON(WEAPON)**.
+
+To **set the IFAK**, the **3 magical slots** above the binocular slot, use **PACKIFAK(SLOT1, SLOT2, SLOT3)**.
+
+Example:
+
+    case "SL": {
+
+        PACKIFAK(1, 0, 1);
+
+        ADDMAGAZINES("ACE_Morphine", 1);
+
+        ADDWEAPON("ACE_Map");
+
+        ADDWEAPON("Binocular");
+
+        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+
+        ADDWEAPON("ACE_M16A4_EOT");
+
+        ADDMAGAZINES("ACE_33Rnd_9x19_G18", 2);
+
+        ADDWEAPON("ACE_Glock18");
+        
+        ADDWEAPON("ACE_CharliePack");
+        
+        ADDRUCKMAGAZINES("ACE_33Rnd_9x19_G18", 2);
+
+        ADDRUCKWEAPONS("ACE_Glock18", 2);
+        
+        ADDONBACKWEAPON("ACE_M136_CSRS");
+
     };
-Now that you have a **case**, you can start adding the basic commands and the block commands. note that you only call the name of the block name without the **#define** part. you can add multiple cases within the **_type** area.
 
-the final product should be
+![example](http://s30.postimg.org/t45hqogep/gear_inf.png)
 
-    switch (_type) do {
-
-       case "name":
-       {
-
-          gear stuff goes here.
-
-       };    
-
-    };
-
-within the unit's init, you need to put
-
-    [this, "SL", "1.1 HITMAN"] call GEARSCRIPT;
-
-the **SL** should match one of the case names. that is all you need to make a gear script with Olsen's framework 2.0
+# Defines
