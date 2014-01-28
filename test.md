@@ -26,7 +26,7 @@ Example: _LOADOUT is not valid code._
     };
 
 # Making a loadout
-When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To **clear out** the inventory **CLEARCARGO** is used.
+When making a **loadout** if you give the unit the **magazines** for the weapon, **before** giving him the **weapon**, he will spawn with the weapon **loaded**. Before packing a **backpack** you need to add the **backpack** first.
 
 To **add weapons** use **ADDMAGAZINECARGO(MAGAZINE, AMMOUNT)**.
 
