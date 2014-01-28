@@ -42,6 +42,8 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 
     };
 
+[example](http://s16.postimg.org/504l27dwl/humvee.png)
+
 **Add additional** example:
 
     case "UAZ": {
@@ -53,3 +55,5 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
         ADDMAGAZINECARGO("30Rnd_545x39_AK", 20);
 
     };
+
+![http://s4.postimg.org/dwrsw0tkt/uaz.png](example)
