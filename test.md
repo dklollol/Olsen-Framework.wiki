@@ -45,6 +45,10 @@ Example:
         ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
 
         ADDWEAPON("ACE_M16A4_EOT");
+
+        ADDMAGAZINES("ACE_33Rnd_9x19_G18", 2);
+
+        ADDWEAPON("ACE_Glock18");
         
         ADDWEAPON("ACE_CharliePack");
         
