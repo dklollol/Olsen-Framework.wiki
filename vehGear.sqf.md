@@ -26,4 +26,30 @@ Example: _LOADOUT is not valid code._
     };
 
 # Making a vehicle loadout
-When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To **clear out** the inventory [clearMagazineCargo](http://community.bistudio.com/wiki/clearMagazineCargo) and [clearWeaponCargo](http://community.bistudio.com/wiki/clearWeaponCargo) is used.
+When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To **clear out** the inventory **CLEARCARGO** is used.
+
+Clean out example:
+
+    case "HUMMVEE": {
+
+        CLEARCARGO;
+
+        ADDWEAPONCARGO("ACE_M16A4_EOT", 3);
+
+        ADDMAGAZINECARGO("ACE_30Rnd_556x45_S_Stanag", 20);
+        
+        ...
+
+    };
+
+Add additional example:
+
+    case "UAZ": {
+
+        ADDWEAPONCARGO("ACE_AK74M_Kobra", 2);
+
+        ADDMAGAZINECARGO("30Rnd_545x39_AK", 20);
+        
+        ...
+
+    };
