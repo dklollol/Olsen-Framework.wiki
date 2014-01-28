@@ -73,7 +73,9 @@ Example:
 ![example](http://s30.postimg.org/t45hqogep/gear_inf.png)
 
 # Defines
-Using **defines** is a technique to **reduce the size** of your gear script and make it **smaller**. When ever **2 loadouts** have a minimum of **2 items in common** it is worth making a **define**.
+Using **defines** is a technique to **reduce the size** of your gear script and make it **smaller**. When ever **2 loadouts** have a minimum of **2 items in common** it is worth making a **define**. 
+
+The format for using defines is **#define NAME \** where **NAME** is what the compiler will **match** on and **replace** with the code in the **define**. **Every line** inside a define has to **end** with **\** **except for the last line**. What **\** does is it tells the define to **include the next line**.
 
 **Example**:
 
@@ -108,3 +110,5 @@ Using **defines** is a technique to **reduce the size** of your gear script and 
             ADDWEAPON("ACE_M4A1_C");
         };
     };
+
+# Dynamic defines
