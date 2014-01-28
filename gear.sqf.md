@@ -116,3 +116,4 @@ The format for using defines is **#define NAME \** where **NAME** is what the co
     };
 
 # Dynamic defines
+The more **powerful** thing about **defines** is that you can give them **parameters** like a normal function. It is **just like before** but the **parameters** are written like this: **#define NAME(PARAMETER1, PARAMETER2, PARAMETER3, ... )**.
