@@ -32,9 +32,11 @@ To **add weapons** use **ADDWEAPON(WEAPON)**.
 
 To **add magazines** use **ADDMAGAZINES(MAGAZINE, AMOUNT)**.
 
-To **add weapons** to the **backpack** use **ADDONBACKWEAPON(WEAPON, AMOUNT)**.
+To **add weapons** to the **backpack** use **ADDRUCKWEAPONS(WEAPON, AMOUNT)**.
 
 To **add magazines** to the **backpack** use **ADDRUCKMAGAZINES(MAGAZINE, AMOUNT)**.
+
+To **add a weapon** on the **ACE back slot** use ADDONBACKWEAPON(WEAPON)**.
 
 
 Example:
