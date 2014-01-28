@@ -28,6 +28,10 @@ Example: _LOADOUT is not valid code._
 # Making a vehicle loadout
 When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To **clear out** the inventory **CLEARCARGO** is used.
 
+[All ACE classnames](http://browser.six-projects.net/cfg_weapons)
+
+[All UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
+
 To **add magazines** use **ADDMAGAZINECARGO(MAGAZINE, AMMOUNT)**.
 
 To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
