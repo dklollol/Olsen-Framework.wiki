@@ -1,3 +1,5 @@
+![cat](http://kuvaton.com/browse/28796/cat_and_gun.jpg)
+
 The gear.sqf file is used to set the **inventory** of **unit**.
 
 To **give** a unit a **custom loadout** you use **[this, LOADOUT, GROUPNAME] call GEARSCRIPT**, in the **initialization field** of the unit, where **NAME** is the **custom text name** of the loadout and **GROUPNAME** is the [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names).
