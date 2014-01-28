@@ -42,7 +42,7 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 
     };
 
-[example](http://s16.postimg.org/504l27dwl/humvee.png)
+![example](http://s16.postimg.org/504l27dwl/humvee.png)
 
 **Add additional** example:
 
@@ -56,4 +56,4 @@ To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
 
     };
 
-![http://s4.postimg.org/dwrsw0tkt/uaz.png](example)
+![example](http://s4.postimg.org/dwrsw0tkt/uaz.png)
