@@ -2,11 +2,19 @@ The **gear.sqf** is used to give individual units custom gear. It is preferred b
 
     ADDWEAPON("Weapon name");
 
+This command adds the specified weapon to the unit's gear
+
     ADDMAGAZINES("Magazine name", # of magazines);
+
+This command adds the number of specified magazines to the unit's gear
 
     ADDONBACKWEAPON("Weapon name");
 
+This command adds the weapon to the ACE back slot on a unit's gear
+
     ADDRUCKMAGAZINES("Magazine name", 3 of magazines);
+
+This command adds the specified amount of magazines to the backpack. **MUST** have a backpack on to show up.
 
 If you want to start the mission with the weapon loaded, put the **ADDMAGAZINES** command before **ADDWEAPON**. to start unloaded, **ADDWEAPON** goes before **ADDMAGAZINES**. these can be considered **basic commands** and will be the basis of all gear additions. This will do fine as a starting point but if you have multiple **classes** or the special gear for the unit. you can group up the commands into a **#define _name_** function. the example below shows how to make said function. It is usually best to make the name in all caps.
 
