@@ -30,7 +30,7 @@ When making a **loadout** if you give the unit the **magazines** for the weapon,
 
 To **add weapons** use **ADDWEAPON(WEAPON)**.
 
-To **add magazines** use **ADDMAGAZINES((MAGAZINE, AMMOUNT)**.
+To **add magazines** use **ADDMAGAZINES(MAGAZINE, AMMOUNT)**.
 
 Example:
 
@@ -49,6 +49,8 @@ Example:
         ADDWEAPON("ACE_CharliePack");
         
         ADDRUCKMAGAZINES("SmokeShellGreen", 2);
+
+        ADDRUCKWEAPONS("ACE_Glock18", 2);
         
         ADDONBACKWEAPON("ACE_M136_CSRS");
 
