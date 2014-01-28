@@ -75,3 +75,4 @@ Example:
 ![example](http://s30.postimg.org/t45hqogep/gear_inf.png)
 
 # Defines
+Using **defines** is a technique to reduce the size of your gear script and make it
