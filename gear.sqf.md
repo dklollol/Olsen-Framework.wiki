@@ -122,7 +122,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
 
     switch (_type) do {
         case "SL": {
-            BASIC;
             ADDWEAPON("Binocular");
             ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
             ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
@@ -134,7 +133,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
         };
 
         case "FL": {
-            BASIC;
             ADDWEAPON("Binocular");
             ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
             ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
@@ -147,7 +145,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
         };
         
         case "LAT": {
-            BASIC;
             ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
             ADDWEAPON("ACE_M16A4_EOT");
             ADDMAGAZINES("HandGrenade_West", 2);
@@ -168,7 +165,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
 
     switch (_type) do {
         case "SL": {
-            BASIC;
             USMCGEAR(7, 1, 2, 1, 1);
             ADDWEAPON("Binocular");
             ADDWEAPON("ACE_M16A4_EOT");
@@ -176,7 +172,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
         };
         
         case "FL": {
-            BASIC;
             USMCGEAR(7, 1, 2, 2, 0);
             ADDWEAPON("Binocular");
             ADDMAGAZINES("1Rnd_HE_M203", 4);
@@ -186,7 +181,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
         };
 
         case "LAT": {
-            BASIC;
             USMCGEAR(8, 0, 2, 2, 0);
             ADDWEAPON("ACE_M16A4_EOT");
             ADDWEAPON("ACE_CharliePack");
