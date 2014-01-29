@@ -1,11 +1,17 @@
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
 
-# Step 1. Setting up mission
+# Part 1. Setting up mission
 
-# Step 2. Setting up the playable units
+### Start by picking a map in the single player editor.
+![image](http://i58.tinypic.com/10sceiu.png)
 
-# Step 3. Setting up the AI's
+### Save the mission, at the moment the name does not matter
+![image](http://i57.tinypic.com/20usac1.png)
 
-# Step 4. Writing the briefing
+# Part 2. Setting up the playable units
 
-# Step 5. Setting up the end conditions
+# Part 3. Setting up the AI's
+
+# Part 4. Writing the briefing
+
+# Part 5. Setting up the end conditions
