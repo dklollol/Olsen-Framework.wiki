@@ -1,0 +1,1 @@
+[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
