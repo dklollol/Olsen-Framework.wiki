@@ -33,7 +33,6 @@ The following features are currently hard coded into the framework so you will h
 * [Time limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf)
 
 # [Making your first mission](https://github.com/dklollol/Olsen-Framework/wiki/Making your first mission)
-[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
 
 #Community made content
 
