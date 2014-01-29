@@ -5,7 +5,7 @@
 ### Start by picking a map in the single player editor.
 ![image](http://i58.tinypic.com/10sceiu.png)
 
-### Save the mission, at the moment the name does not matter
+### Save the mission, at the moment the name does not matter.
 ![image](http://i57.tinypic.com/20usac1.png)
 
 # Part 2. Setting up the playable units
