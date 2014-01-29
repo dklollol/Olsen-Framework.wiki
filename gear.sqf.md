@@ -190,7 +190,6 @@ The more **powerful** thing about **defines** is that you can give them **parame
             USMCGEAR(8, 0, 2, 2, 0);
             ADDWEAPON("ACE_M16A4_EOT");
             ADDWEAPON("ACE_CharliePack");
-            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6);
             ADDONBACKWEAPON("ACE_M136_CSRS");
         };
     };
