@@ -11,6 +11,8 @@
 ### Find the mission in %UserProfile%\Documents\ArmA 2\missions\
 ![image](http://i59.tinypic.com/14m9o92.png)
 
+### [Download the framework](https://github.com/dklollol/Olsen-Framework/archive/master.zip) and add it to the mission.
+
 # Part 2. Setting up the playable units
 
 # Part 3. Setting up the AI's
