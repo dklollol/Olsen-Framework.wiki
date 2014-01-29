@@ -8,6 +8,9 @@
 ### Save the mission, at the moment the name does not matter.
 ![image](http://i57.tinypic.com/20usac1.png)
 
+### Find the mission in %UserProfile%\Documents\ArmA 2\missions\
+![image](http://i59.tinypic.com/14m9o92.png)
+
 # Part 2. Setting up the playable units
 
 # Part 3. Setting up the AI's
