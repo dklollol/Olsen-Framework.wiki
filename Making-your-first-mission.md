@@ -152,6 +152,9 @@
         ADDRUCKMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
     };
 
+### Make the second fireteam.
+![image](http://i60.tinypic.com/4iztk3.png)
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
