@@ -152,7 +152,7 @@
         ADDRUCKMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
     };
 
-### Copy the first fireteam to make the second fireteam. Then link them to the squad leader, using the F2 group tool with drag and drop, in the right order.
+### Copy the first fireteam to make the second fireteam and make them playable. Then link them to the squad leader, using the F2 group tool with drag and drop, in the right order.
 ![image](http://i61.tinypic.com/ht8tgm.png)
 ![image](http://i60.tinypic.com/4iztk3.png)
 ![image](http://i59.tinypic.com/161neq0.png)
