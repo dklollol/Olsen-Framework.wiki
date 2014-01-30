@@ -153,6 +153,7 @@
     };
 
 ### Copy the first fireteam to make the second fireteam and link them to the squad leader, using the F2 group tool, in the right order.
+![image](http://i61.tinypic.com/ht8tgm.png)
 ![image](http://i60.tinypic.com/4iztk3.png)
 ![image](http://i59.tinypic.com/161neq0.png)
 
