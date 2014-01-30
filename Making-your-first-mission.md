@@ -154,6 +154,7 @@
 
 ### Make the second fireteam.
 ![image](http://i60.tinypic.com/4iztk3.png)
+![image](http://i59.tinypic.com/161neq0.png)
 
 # Part 3. Setting up the AI's
 
