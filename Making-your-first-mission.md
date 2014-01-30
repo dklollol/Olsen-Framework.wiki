@@ -90,7 +90,7 @@
         };
     };
 
-### Create the first squad, with its squad leader and 1 fire team.
+### Create the first squad, with its squad leader and 1 fireteam.
 ![image](http://i60.tinypic.com/33cu14g.png)
 ![image](http://i60.tinypic.com/142vgoi.png)
 
