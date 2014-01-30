@@ -97,6 +97,8 @@
 ![image](http://i60.tinypic.com/142vgoi.png)
 ![image](http://i59.tinypic.com/1zgrgq9.png)
 
+### Write their gear cases.
+
     case "FL": {
         BASIC;
         ADDWEAPON("Binocular");
