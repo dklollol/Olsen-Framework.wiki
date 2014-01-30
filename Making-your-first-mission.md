@@ -22,6 +22,74 @@
 ### Write the description and setup the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) and [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names) for each unit in the command element.
 ![image](http://i62.tinypic.com/v79jy0.png)
 
+    #include "core\gearCore.sqf" //DO NOT REMOVE
+
+    #define BASIC \
+    ADDWEAPON("ACE_Map"); \
+    ADDWEAPON("ItemWatch"); \
+    ADDWEAPON("ItemCompass"); \
+    ADDWEAPON("ACRE_PRC343"); \
+    ADDWEAPON("ACE_Earplugs"); \
+    PACKIFAK(1, 1, 0); \
+    ADDMAGAZINES("ACE_Morphine", 1); \
+    ADDMAGAZINES("ACE_Epinephrine", 1);
+
+    switch (_type) do {
+        case "CO": {
+            BASIC;
+            ADDWEAPON("ItemGPS");
+            ADDWEAPON("ACE_Map_Tools");
+            ADDWEAPON("Binocular");
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
+            ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDWEAPON("ACE_M4A1_C");
+            ADDMAGAZINES("7Rnd_45ACP_1911", 2);
+            ADDWEAPON("Colt1911");
+            ADDMAGAZINES("SmokeShellGreen", 1);
+            ADDMAGAZINES("SmokeShell", 1);
+            ADDWEAPON("ACRE_PRC117F");
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDRUCKMAGAZINES("SmokeShell", 1);
+            ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+        };
+
+        case "2IC": {
+            BASIC;
+            ADDWEAPON("ItemGPS");
+            ADDWEAPON("ACE_Map_Tools");
+            ADDWEAPON("Binocular");
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
+            ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDWEAPON("ACE_M4A1_C");
+            ADDMAGAZINES("15Rnd_9x19_M9", 2);
+            ADDWEAPON("M9");
+            ADDMAGAZINES("SmokeShellGreen", 1);
+            ADDMAGAZINES("SmokeShell", 1);
+            ADDWEAPON("ACRE_PRC117F");
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
+            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+            ADDRUCKMAGAZINES("SmokeShell", 1);
+            ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+        };
+
+        case "MEDIC": {
+            BASIC;
+            ADDMAGAZINES("ACE_Tourniquet", 1);
+            ADDMAGAZINES("ACE_Medkit", 6);
+            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
+            ADDWEAPON("ACE_M16A4_EOT");
+            ADDMAGAZINES("SmokeShell", 4);
+            ADDWEAPON("ACE_Rucksack_MOLLE_Green_Medic");
+            ADDRUCKMAGAZINES("ACE_Medkit", 6);
+            ADDRUCKMAGAZINES("ACE_Epinephrine", 12);
+            ADDRUCKMAGAZINES("ACE_Morphine", 12);
+            ADDRUCKMAGAZINES("ACE_LargeBandage", 8);
+            ADDRUCKMAGAZINES("ACE_Bandage", 16);
+            ADDRUCKMAGAZINES("ACE_Tourniquet", 2);
+        };
+    };
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
