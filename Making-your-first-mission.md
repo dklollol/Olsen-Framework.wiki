@@ -143,6 +143,8 @@
         ADDMAGAZINES("20Rnd_762x51_DMR", 7);
         ADDMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
         ADDWEAPON("DMR");
+        ADDMAGAZINES("15Rnd_9x19_M9", 4);
+        ADDWEAPON("M9");
         ADDMAGAZINES("HandGrenade_West", 2);
         ADDMAGAZINES("SmokeShell", 2);
         ADDWEAPON("ACE_CharliePack");
