@@ -22,6 +22,8 @@
 ### Write the description and setup the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) and [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names) for each unit in the command element.
 ![image](http://i62.tinypic.com/v79jy0.png)
 
+### Write their gear cases. _(Full gear script example)_
+
     #include "core\gearCore.sqf" //DO NOT REMOVE
 
     #define BASIC \
