@@ -112,7 +112,7 @@
         ADDRUCKMAGAZINES("1Rnd_Smoke_M203", 6);
     };
 
-    case "LAT": {
+    case "AT": {
         BASIC;
         ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
         ADDWEAPON("ACE_M16A4_EOT");
@@ -135,6 +135,7 @@
     
     case "MARKSMAN": {
         BASIC;
+        ADDWEAPON("Binocular");
         ADDMAGAZINES("20Rnd_762x51_DMR", 7);
         ADDMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
         ADDWEAPON("DMR");
@@ -143,7 +144,6 @@
         ADDWEAPON("ACE_CharliePack");
         ADDRUCKMAGAZINES("20Rnd_762x51_DMR", 5);
         ADDRUCKMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
-
     };
 
 # Part 3. Setting up the AI's
