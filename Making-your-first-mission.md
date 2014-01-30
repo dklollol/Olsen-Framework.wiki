@@ -16,6 +16,12 @@
 
 # Part 2. Setting up the playable units
 
+### Now that the framework is installed start by putting down the command element. Set them to playable and set special to none.
+![image](http://i57.tinypic.com/1y6f4j.png)
+
+### Write the description and [setup the gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) for each unit in the command element.
+![image](http://i57.tinypic.com/syxt28.png)
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
