@@ -93,6 +93,7 @@
 ### Create the first squad, with its squad leader and 1 fireteam.
 ![image](http://i60.tinypic.com/33cu14g.png)
 ![image](http://i60.tinypic.com/142vgoi.png)
+![image](http://i59.tinypic.com/1zgrgq9.png)
 
 # Part 3. Setting up the AI's
 
