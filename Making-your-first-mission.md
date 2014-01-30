@@ -95,6 +95,57 @@
 ![image](http://i60.tinypic.com/142vgoi.png)
 ![image](http://i59.tinypic.com/1zgrgq9.png)
 
+    case "FL": {
+        BASIC;
+        ADDWEAPON("Binocular");
+        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+        ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+        ADDMAGAZINES("1Rnd_HE_M203", 4);
+        ADDWEAPON("ACE_M16A4_EOT_GL");
+        ADDMAGAZINES("1Rnd_Smoke_M203", 2);
+        ADDMAGAZINES("HandGrenade_West", 2);
+        ADDMAGAZINES("SmokeShell", 2);
+        ADDWEAPON("ACE_CharliePack");
+        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 5);
+        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+        ADDRUCKMAGAZINES("1Rnd_HE_M203", 12);
+        ADDRUCKMAGAZINES("1Rnd_Smoke_M203", 6);
+    };
+
+    case "LAT": {
+        BASIC;
+        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
+        ADDWEAPON("ACE_M16A4_EOT");
+        ADDMAGAZINES("HandGrenade_West", 2);
+        ADDMAGAZINES("SmokeShell", 2);
+        ADDWEAPON("ACE_CharliePack");
+        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6);
+        ADDONBACKWEAPON("ACE_M136_CSRS");
+    };
+    
+    case "AR": {
+        BASIC;
+        ADDWEAPON("ACE_SpareBarrel");
+        ADDMAGAZINES("ACE_200Rnd_556x45_T_M249", 4);
+        ADDWEAPON("ACE_M249_AIM");
+        ADDMAGAZINES("HandGrenade_West", 2);
+        ADDMAGAZINES("SmokeShell", 2);
+        ADDWEAPON("ACE_CharliePack");
+    };
+    
+    case "MARKSMAN": {
+        BASIC;
+        ADDMAGAZINES("20Rnd_762x51_DMR", 7);
+        ADDMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
+        ADDWEAPON("DMR");
+        ADDMAGAZINES("HandGrenade_West", 2);
+        ADDMAGAZINES("SmokeShell", 2);
+        ADDWEAPON("ACE_CharliePack");
+        ADDRUCKMAGAZINES("20Rnd_762x51_DMR", 5);
+        ADDRUCKMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
+
+    };
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
