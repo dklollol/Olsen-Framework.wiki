@@ -19,7 +19,7 @@
 ### Now that the framework is installed start by putting down the command element. Set them to playable and set special to none.
 ![image](http://i57.tinypic.com/1y6f4j.png)
 
-### Write the description and setup the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) and [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names) for each unit in the command element.
+### Write the description and setup the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) and [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names) and set the rank for each unit in the command element.
 ![image](http://i62.tinypic.com/v79jy0.png)
 
 ### Write their gear cases. _(Full gear script example)_
