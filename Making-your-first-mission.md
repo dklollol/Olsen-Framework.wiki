@@ -20,7 +20,7 @@
 ![image](http://i57.tinypic.com/1y6f4j.png)
 
 ### Write the description and [setup the gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) for each unit in the command element.
-![image](http://i57.tinypic.com/syxt28.png)
+![image](http://i62.tinypic.com/v79jy0.png)
 
 # Part 3. Setting up the AI's
 
