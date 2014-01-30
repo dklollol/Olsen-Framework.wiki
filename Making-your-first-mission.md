@@ -90,6 +90,9 @@
         };
     };
 
+### Create the first squad, with its squad leader and 1 fire team.
+![image](http://i60.tinypic.com/33cu14g.png)
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
