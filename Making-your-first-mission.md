@@ -159,6 +159,7 @@
 
 ### To finish the platoon make 2 copies of the squad and correct their group names and description and make them playable.
 ![image](http://i62.tinypic.com/15wmo7s.png)
+![image](http://i60.tinypic.com/30rv7ys.png)
 
 # Part 3. Setting up the AI's
 
