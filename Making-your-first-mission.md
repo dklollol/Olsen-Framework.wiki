@@ -162,6 +162,7 @@
 ![image](http://i60.tinypic.com/30rv7ys.png)
 
 ### At last you set the max players in the [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
+![image](http://i58.tinypic.com/9u0z0g.png)
 
 # Part 3. Setting up the AI's
 
