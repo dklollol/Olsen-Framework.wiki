@@ -161,6 +161,8 @@
 ![image](http://i62.tinypic.com/15wmo7s.png)
 ![image](http://i60.tinypic.com/30rv7ys.png)
 
+### At last you set the max players in the [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
+
 # Part 3. Setting up the AI's
 
 # Part 4. Writing the briefing
