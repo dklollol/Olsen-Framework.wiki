@@ -168,4 +168,8 @@
 
 # Part 4. Writing the briefing
 
+### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
+
 # Part 5. Setting up the end conditions
+
+# Part 6. Finishing up the mission
