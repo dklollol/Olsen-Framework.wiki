@@ -99,6 +99,24 @@
 
 ### Write their gear cases.
 
+    case "SL": {
+        BASIC;
+        ADDWEAPON("ItemGPS");
+        ADDWEAPON("ACE_Map_Tools");
+        ADDWEAPON("Binocular");
+        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
+        ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+        ADDWEAPON("ACE_M16A4_EOT");
+        ADDMAGAZINES("HandGrenade_West", 2);
+        ADDMAGAZINES("SmokeShellGreen", 1);
+        ADDMAGAZINES("SmokeShell", 1);
+        ADDWEAPON("ACRE_PRC117F");
+        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
+        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
+        ADDRUCKMAGAZINES("SmokeShell", 1);
+        ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+    };
+
     case "FL": {
         BASIC;
         ADDWEAPON("Binocular");
