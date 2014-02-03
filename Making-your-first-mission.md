@@ -223,7 +223,7 @@
     ENDTAB;
 
     NEWTAB("VI. Mission notes:") //This is shown for everyone
-    Time limit: 45 minutes<br />
+    Time limit: 30 minutes<br/>
     Olsen Framework V2.0
     ENDTAB;
 
@@ -232,12 +232,12 @@
     case west: { //If player is west he receives this briefing
 
     NEWTAB("V. Command & Signal:")
-    Long Range Radio<br />
-    - Platoon 1: CH 1<br />
-    <br />
-    Short Range Radio<br />
-    - Section 1'1: CH 1<br />
-    - Section 1'2: CH 2<br />
+    Long Range Radio<br/>
+    - Platoon 1: CH 1<br/>
+    <br/>
+    Short Range Radio<br/>
+    - Section 1'1: CH 1<br/>
+    - Section 1'2: CH 2<br/>
     - Section 1'3: CH 3
     ENDTAB;
 
