@@ -190,6 +190,21 @@
 ### Next put down the ai units.
 ![image](http://i62.tinypic.com/110km6t.jpg)
 
+### Next is to add some assets but first we must customize the [team names](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-setting-up-teams). 
+
+    ADDPLAYABLETEAM(west, "US Army");
+    ADDAITEAM(east, "Russian Armed Forces");
+
+![image](http://i60.tinypic.com/27y49ys.png)
+
+### With the teams setup we can now add assets for [tracking](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-tracking-vehicles).
+
+    (vehicle this) setVariable ["vehName", "BTR-70"];
+
+    (vehicle this) setVariable ["vehTeam", "Russian Armed Forces"];
+
+![image](http://i57.tinypic.com/2qxbwc5.png) 
+
 # Part 4. Writing the briefing
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
