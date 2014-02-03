@@ -218,6 +218,54 @@
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
 
+    NEWTAB("VI. Mission notes:") //This is shown for everyone
+    Time limit: 30 minutes<br />
+    Olsen Framework V2.0
+    ENDTAB;
+
+    switch (side player) do { //Checks what team the player is on
+
+    case west: { //If player is west he receives this briefing
+
+    NEWTAB("V. Command & Signal:")
+    Long Range Radio<br />
+    - Platoon 1: CH 1, Freq: 36.625<br />
+    <br />
+    Short Range Radio<br />
+    - Section 1'1: CH 1<br />
+    - Section 1'2: CH 2<br />
+    - Section 1'3: CH 3
+    ENDTAB;
+
+    NEWTAB("IV. Service Support:")
+    Due to issues with securing the MSR, there will be no support for the duration of this mission.
+    ENDTAB;
+
+    NEWTAB("III. Execution:")
+    Mission execution is at commands discretion.
+    ENDTAB;
+
+    NEWTAB("II. Mission:")
+    1. Clear Schlagte from enemy forces.
+    2. Destroy the fuel truck parked inside Schlagte.
+    ENDTAB;
+
+    NEWTAB("B. Friendly Forces:")
+    The friendly forces consists of a full platoon of US Army Light Infantry.
+    ENDTAB;
+
+    NEWTAB("A. Enemy Forces:")
+    The enemy forces consists of a small platoon of well equipped Russian reservists ready for their first taste of action.
+    ENDTAB;
+
+    NEWTAB("I. Situation:")
+    Operation SPARROW is fully underway and your platoon has been tasked with clearing Schlagte and destroying the fuel truck, to halt their mobilization across the frontline.
+    ENDTAB;
+
+    }; //End of west case
+
+    }; //End of switch
+
 # Part 5. Setting up the end conditions
 
 # Part 6. Finishing up the mission
