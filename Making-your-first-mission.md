@@ -218,8 +218,12 @@
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
 
+    NEWTAB("Game Mastering") //This is shown for everyone
+    This mission is not designed for game mastering and should only be manipulated for technical, administrative or diagnostic purposes.
+    ENDTAB;
+
     NEWTAB("VI. Mission notes:") //This is shown for everyone
-    Time limit: 30 minutes<br />
+    Time limit: 45 minutes<br />
     Olsen Framework V2.0
     ENDTAB;
 
