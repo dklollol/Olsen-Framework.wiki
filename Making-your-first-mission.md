@@ -187,6 +187,9 @@
 ### Start by forming up your playable units.
 ![image](http://i60.tinypic.com/ftnbs2.png)
 
+### Next put down the ai units.
+![image](http://i62.tinypic.com/110km6t.jpg)
+
 # Part 4. Writing the briefing
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
