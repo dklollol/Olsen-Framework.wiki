@@ -193,6 +193,7 @@
 ### Next is to add some assets but first we must customize the [team names](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-setting-up-teams). 
 
     ADDPLAYABLETEAM(west, "US Army");
+
     ADDAITEAM(east, "Russian Armed Forces");
 
 ![image](http://i60.tinypic.com/27y49ys.png)
