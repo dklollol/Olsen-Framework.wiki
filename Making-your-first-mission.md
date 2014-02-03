@@ -223,7 +223,7 @@
     ENDTAB;
 
     NEWTAB("VI. Mission notes:") //This is shown for everyone
-    Time limit: 30 minutes<br/>
+    Time limit: 45 minutes<br/>
     Olsen Framework V2.0
     ENDTAB;
 
