@@ -205,6 +205,14 @@
 
 ![image](http://i57.tinypic.com/2qxbwc5.png) 
 
+### At last we will be adding a truck as a mission objective, to reference it in the end conditions we will call it TRUCK.
+
+    (vehicle this) setVariable ["vehName", "Ural 4320 Fuel truck (Objective)"];
+	
+    (vehicle this) setVariable ["vehTeam", "Russian Armed Forces"];
+
+![image](http://i58.tinypic.com/2ppzkp4.png)
+
 # Part 4. Writing the briefing
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
