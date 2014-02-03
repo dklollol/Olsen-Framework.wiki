@@ -233,7 +233,7 @@
 
     NEWTAB("V. Command & Signal:")
     Long Range Radio<br />
-    - Platoon 1: CH 1, Freq: 36.625<br />
+    - Platoon 1: CH 1<br />
     <br />
     Short Range Radio<br />
     - Section 1'1: CH 1<br />
