@@ -395,10 +395,16 @@ For the truck:
         
     };
 
-### At last we write the description for the mission and name the mission. Also remember to set the date and time of day.
+### Now we write the description for the mission and name the mission. Also remember to set the date and time of day.
 
     CO30_Fuel_on_fire_V1
     
     JIP, NO RESPAWN, 45 MIN LIMIT, TOWN ASSUALT, US VS RU
 
 ![image](http://i59.tinypic.com/2e34yt0.png)
+
+### At last we rename the mission folder to the new mission name and now its ready to be exported to multiplayer.
+
+![image](http://i61.tinypic.com/34o520w.png)
+
+
