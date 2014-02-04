@@ -350,4 +350,4 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ### Next we correct the [time limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) to match the briefing.
 
-    timeLimit = 60 * 45;
+    timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min 
