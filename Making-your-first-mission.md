@@ -228,6 +228,18 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ![image](http://i58.tinypic.com/2ppzkp4.png)
 
+### To demonstrate the [vehicle gear script](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf), we will use it to clear the cargo of the fuel truck.
+
+    case "TRUCK": {
+        CLEARCARGO;
+    };
+
+For the truck:
+
+    [this, "TRUCK"] call VEHGEARSCRIPT;
+
+![image](http://i58.tinypic.com/24ew3g3.png)
+
 # Part 4. Writing the briefing
 
 ### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
