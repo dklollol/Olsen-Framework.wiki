@@ -330,4 +330,6 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
         ENDMISSION("The US Army has retreated due to high casualties."); 
     };
 
+![image](http://i60.tinypic.com/2hefzmq.png)
+
 # Part 6. Finishing up the mission
