@@ -333,3 +333,17 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 ![image](http://i60.tinypic.com/2hefzmq.png)
 
 # Part 6. Finishing up the mission
+
+### Now we decide what modules to use in the mission. In this case we don't need the radio scrambler, since its coop, and we don't want extended revive.
+
+    // ADDMODULE("radio scrambler");
+
+    // ADDMODULE("extended revive");
+
+    ADDMODULE("time sync");
+
+    ADDMODULE("start text");
+
+    ADDMODULE("safe spawn");
+
+    ADDMODULE("jip teleport");
