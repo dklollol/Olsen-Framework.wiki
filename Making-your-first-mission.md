@@ -367,6 +367,16 @@ For the truck:
 
     timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min
 
+### Next we customize the settings.sqf of the start text module to fit the scenario.
+
+    // AREA
+    // Text displayed at the start showing what area of the map you spawned in.
+    #define AREA "South of Schlagte"
+
+    // MAP
+    // Text displayed at the start showing what map your playing.
+    #define MAP "Schwemlitz"
+
 ### For example if you wanted to make a mission with low visibility you would have to change the view distance in the [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf#wiki-view-distances).
 
     if (isServer) then {
