@@ -356,3 +356,17 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
     timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min
 
 ### For example if you wanted to make a mission with low visibility you would have to change the view distance in the [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf#wiki-view-distances).
+
+    if (isServer) then {
+
+        setViewDistance 1000; //View distance for the server (the ai's)
+
+    };
+
+    if (!isDedicated) then {
+
+        setViewDistance 1000; //View distance for the player
+        
+        missionNamespace setVariable ["ace_viewdistance_limit", 1000]; //The limit the player can change his view distance to
+        
+    };
