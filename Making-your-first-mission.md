@@ -377,6 +377,8 @@ For the truck:
     // Text displayed at the start showing what map your playing.
     #define MAP "Schwemlitz"
 
+![image](http://i60.tinypic.com/2z8vz1f.png)
+
 ### For example if you wanted to make a mission with low visibility you would have to change the view distance in the [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf#wiki-view-distances).
 
     if (isServer) then {
