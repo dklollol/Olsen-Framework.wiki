@@ -249,7 +249,8 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
     Short Range Radio<br/>
     - Section 1'1: CH 1<br/>
     - Section 1'2: CH 2<br/>
-    - Section 1'3: CH 3
+    - Section 1'3: CH 3<br/>
+    - Section 1'6: CH 6
     ENDTAB;
 
     NEWTAB("IV. Service Support:")
