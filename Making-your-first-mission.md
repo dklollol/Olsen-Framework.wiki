@@ -303,6 +303,8 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ### Next we use a trigger to estimate the RADIUS for the end condition, don't forget to remove the trigger afterwards.
 
+    AREAAICOUNT(east, 200, SCHLAGTE, _schlagte);
+
 ![image](http://i58.tinypic.com/5wfpcz.png)
 
 # Part 6. Finishing up the mission
