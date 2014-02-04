@@ -320,4 +320,12 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
         };
     };
 
+### At last we add a casualty check at 70% to end the mission if everything goes horribly wrong.
+
+    CASUALTYCHECK("US Army", _westCasualty);
+
+    if (_westCasualty >= 70) exitWith {
+        ENDMISSION("The US Army has retreated due to high casualties."); 
+    };
+
 # Part 6. Finishing up the mission
