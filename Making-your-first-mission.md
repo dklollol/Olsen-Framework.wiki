@@ -347,3 +347,5 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
     ADDMODULE("safe spawn");
 
     ADDMODULE("jip teleport");
+
+### Next we correct the [time limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) to what
