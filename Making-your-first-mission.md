@@ -291,13 +291,15 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ### Next we make a second end condition for clearing Schlagte.
 
-    AREAAICOUNT(east, RADIUS, SCHLAGTE, _schlagte);
+    AREAAICOUNT(east, RADIUS, OBJECT, _schlagte);
 
     if (_schlagte == 0) exitWith {
         ENDMISSION("The US Army have cleared the town of Schlagte.");
     };
 
 ### First we make an game logic called SCHLAGTE so that the mission knows from where to check.
+
+    AREAAICOUNT(east, RADIUS, SCHLAGTE, _schlagte);
 
 ![image](http://i61.tinypic.com/1zlak4o.png)
 
