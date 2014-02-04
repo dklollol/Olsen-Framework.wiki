@@ -407,4 +407,4 @@ For the truck:
 
 ![image](http://i61.tinypic.com/34o520w.png)
 
-
+### You can download this test mission [here](https://dl.dropboxusercontent.com/u/3999976/CO30_Fuel_on_fire_V1.WL_Route191.rar) to assist you with using the guide.
