@@ -284,13 +284,13 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 # Part 5. Setting up the end conditions
 
-### We start by making the first [end conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for the destruction of the fuel truck.
+### We start by making the first [end conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for the [destruction](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-destruction-condition) of the fuel truck.
 
     if (!(alive TRUCK)) exitWith {
         ENDMISSION("The US Army have destroyed the fuel truck.");
     };
 
-### Next we make a second end condition for clearing Schlagte.
+### Next we make a second [end conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for clearing Schlagte.
 
     AREAAICOUNT(east, RADIUS, OBJECT, _schlagte);
 
@@ -304,10 +304,12 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ![image](http://i61.tinypic.com/1zlak4o.png)
 
-### Next we use a trigger to estimate the RADIUS for the end condition, don't forget to remove the trigger afterwards.
+### Next we use a trigger to estimate the RADIUS for the [end conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf), don't forget to remove the trigger afterwards.
 
     AREAAICOUNT(east, 200, SCHLAGTE, _schlagte);
 
 ![image](http://i58.tinypic.com/5wfpcz.png)
+
+### At last we need to [link](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-linking-conditions) the end conditions so that both have to be completed for the mission to end.
 
 # Part 6. Finishing up the mission
