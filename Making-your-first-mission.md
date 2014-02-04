@@ -392,3 +392,11 @@ For the truck:
         missionNamespace setVariable ["ace_viewdistance_limit", 1000]; //The limit the player can change his view distance to
         
     };
+
+### At last we write the description for the mission and name the mission. Also remember to set the date and time of day.
+
+    CO30_Fuel_on_fire_V1
+    
+    JIP, NO RESPAWN, 45 MIN LIMIT, TOWN ASSUALT, US VS RU
+
+![image](http://i59.tinypic.com/2e34yt0.png)
