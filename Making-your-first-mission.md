@@ -180,6 +180,9 @@
 ![image](http://i60.tinypic.com/30rv7ys.png)
 
 ### At last you set the max players in the [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
+
+    maxPlayers = 30;
+
 ![image](http://i58.tinypic.com/9u0z0g.png)
 
 # Part 3. Setting up the AI's
@@ -350,4 +353,6 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ### Next we correct the [time limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) to match the briefing.
 
-    timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min 
+    timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min
+
+### For example if you wanted to make a mission with low visibility you would have to change the view distance in the [settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf#wiki-view-distances).
