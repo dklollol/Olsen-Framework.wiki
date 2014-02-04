@@ -310,6 +310,14 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 ![image](http://i58.tinypic.com/5wfpcz.png)
 
-### At last we need to [link](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-linking-conditions) the end conditions so that both have to be completed for the mission to end.
+### Now we need to [link](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-linking-conditions) the end conditions so that both have to be completed for the mission to end.
+
+    if (!(alive TRUCK)) then {
+        AREAAICOUNT(east, 200, SCHLAGTE, _schlagte);
+
+        if (_schlagte == 0) exitWith {
+            ENDMISSION("The US Army have cleared the town of Schlagte and destroyed the fuel truck.");
+        };
+    };
 
 # Part 6. Finishing up the mission
