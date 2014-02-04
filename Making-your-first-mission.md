@@ -283,4 +283,26 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
 
 # Part 5. Setting up the end conditions
 
+### We start by making the first [end conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for the destruction of the fuel truck.
+
+    if (!(alive TRUCK)) exitWith {
+        ENDMISSION("The US Army have destroyed the fuel truck.");
+    };
+
+### Next we make a second end condition for clearing Schlagte.
+
+    AREAAICOUNT(east, RADIUS, SCHLAGTE, _schlagte);
+
+    if (_schlagte == 0) exitWith {
+        ENDMISSION("The US Army have cleared the town of Schlagte.");
+    };
+
+### First we make an game logic called SCHLAGTE so that the mission knows from where to check.
+
+![image](http://i61.tinypic.com/1zlak4o.png)
+
+### Next we use a trigger to estimate the RADIUS for the end condition, don't forget to remove the trigger afterwards.
+
+![image](http://i58.tinypic.com/5wfpcz.png)
+
 # Part 6. Finishing up the mission
