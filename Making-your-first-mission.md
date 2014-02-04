@@ -320,6 +320,8 @@ This line will set-up random way points for the A.I. to follow. Note that, withi
         };
     };
 
+![image](http://i58.tinypic.com/70klsn.png)
+
 ### At last we add a casualty check at 70% to end the mission if everything goes horribly wrong.
 
     CASUALTYCHECK("US Army", _westCasualty);
