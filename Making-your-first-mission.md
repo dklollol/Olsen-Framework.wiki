@@ -203,9 +203,7 @@
 
 ### With the teams setup we can now add assets for [tracking](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-tracking-vehicles).
 
-    (vehicle this) setVariable ["vehName", "BTR-70"];
-
-    (vehicle this) setVariable ["vehTeam", "Russian Armed Forces"];
+    [this, "Humvee BTR-70", "Russian Armed Forces"] call TRACKASSET;
 
 ![image](http://i57.tinypic.com/2qxbwc5.png) 
 
