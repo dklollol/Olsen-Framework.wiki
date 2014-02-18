@@ -31,8 +31,8 @@ To add **vehicles** or **static weapons** to be tracked by the end screen you pu
 
 Example:
 
-    (vehicle this) setVariable ["vehName", "Humvee M2"];
+    [this, "Humvee M2", "USMC"] call TRACKASSET;
 
-    (vehicle this) setVariable ["vehTeam", "USMC"];
+    [this, "UAZ DShKM", "VDV"] call TRACKASSET;
 
 ![End screen example](http://i40.tinypic.com/1rw2ft.png)
