@@ -223,7 +223,7 @@ For the truck:
 
     [this, "TRUCK"] call VEHGEARSCRIPT;
 
-![image](http://i58.tinypic.com/24ew3g3.png)
+![image](http://i61.tinypic.com/jtrs5h.png)
 
 # Part 4. Writing the briefing
 
