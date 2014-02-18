@@ -205,7 +205,7 @@
 
     [this, "BTR-70", "Russian Armed Forces"] call TRACKASSET;
 
-![image](http://i57.tinypic.com/2qxbwc5.png) 
+![image](http://i57.tinypic.com/eqa3w3.png) 
 
 ### At last we will be adding a truck as a mission objective, to reference it in the end conditions we will call it TRUCK.
 
