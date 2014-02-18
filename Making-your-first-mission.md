@@ -203,15 +203,13 @@
 
 ### With the teams setup we can now add assets for [tracking](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-tracking-vehicles).
 
-    [this, "Humvee BTR-70", "Russian Armed Forces"] call TRACKASSET;
+    [this, "BTR-70", "Russian Armed Forces"] call TRACKASSET;
 
 ![image](http://i57.tinypic.com/2qxbwc5.png) 
 
 ### At last we will be adding a truck as a mission objective, to reference it in the end conditions we will call it TRUCK.
 
-    (vehicle this) setVariable ["vehName", "Ural 4320 Fuel truck (Objective)"];
-	
-    (vehicle this) setVariable ["vehTeam", "Russian Armed Forces"];
+    [this, "Ural 4320 Fuel truck (Objective)", "Russian Armed Forces"] call TRACKASSET;
 
 ![image](http://i58.tinypic.com/2ppzkp4.png)
 
