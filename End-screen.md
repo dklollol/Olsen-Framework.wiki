@@ -27,7 +27,7 @@ Example:
     ADDAITEAM(civilian, "Utes civilians");
 
 # Tracking vehicles
-To add **vehicles** or **static weapons** to be tracked by the end screen you use **[this, NAME, TEAM] call TRACKASSET** in the init of the unit on the editor. The **"TEAM"** has to corresponding with the **framework name** of the team. 
+To add **vehicles** or **static weapons** to be tracked by the end screen you use **[this, NAME, TEAM] call TRACKASSET** in the init of the unit on the editor. The **TEAM** has to corresponding with the **framework name** of the team. 
 
 Example:
 
