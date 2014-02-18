@@ -211,7 +211,7 @@
 
     [this, "Ural 4320 Fuel truck (Objective)", "Russian Armed Forces"] call TRACKASSET;
 
-![image](http://i58.tinypic.com/2ppzkp4.png)
+![image](http://i58.tinypic.com/30k8sjd.png)
 
 ### To demonstrate the [vehicle gear script](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf), we will use it to clear the cargo of the fuel truck.
 
