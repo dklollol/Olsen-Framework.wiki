@@ -51,8 +51,6 @@ This is a list of all the currently available framework modules.
 [ORBATs made by the community] (https://github.com/dklollol/Olsen-Framework/wiki/ORBATS)
 
 # TODO:
-[https://github.com/dklollol/Olsen-Framework/wiki/Making-your-first-mission](https://github.com/dklollol/Olsen-Framework/wiki/Making-your-first-mission)
-
 [https://github.com/dklollol/Olsen-Framework/wiki/utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
 
 [https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
